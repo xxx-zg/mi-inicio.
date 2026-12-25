@@ -1,197 +1,413 @@
 {
- "updated": "2026-12-25T02:41:20.894495+00:00",
+ "updated": "2026-12-25T09:44:34.569141+00:00",
  "items": [
   {
-   "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 24 de diciembre",
-   "link": "https://tn.com.ar/economia/2026/12/24/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-24-de-diciembre/",
+   "title": "Un dinosaurio de brazos cortos de Mongolia muestra que los tiranosaurios no eran tan especiales como nos pensamos",
+   "link": "https://muyinteresante.okdiario.com/ciencia/dinosaurio-troodontido-brazos-cortos-evolucion-teropodos.html",
+   "source": "Muy Interesante",
+   "cat": "ciencia",
+   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a26122303-dinosaurio-troodontido-brazos-cortos-evolucion-teropodos-portada-og.jpg",
+   "date": "2026-12-25T09:15:00+00:00"
+  },
+  {
+   "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este viernes 25 de diciembre",
+   "link": "https://tn.com.ar/economia/2026/12/25/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-viernes-25-de-diciembre/",
    "source": "TN",
    "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/BKWRKFNEVFGN5JPRHRH4Q6IBZI.jpg?auth=e403df972a5c7afdccd0e44859cebd8e7a657ff1f6134bd6d330d78b242d4bef",
-   "date": "2026-12-25T02:28:35+00:00"
+   "image": "https://tn.com.ar/resizer/v2/O7JDDHJFA5ELZDGTPETSGNTFQE.jpg?auth=9b8fc8a103fd87b9d3bcf5b24845fe0ce395f3b4e20c3959f7713fb79f3fb52e",
+   "date": "2026-12-25T09:10:33+00:00"
+  },
+  {
+   "title": "“Nos hizo felices”: el periodista Luciano Wernicke revela las historias que hicieron de Messi una leyenda",
+   "link": "https://www.clarin.com/cultura/hizo-felices-periodista-luciano-wernicke-revela-historias-hicieron-messi-leyenda_0_JSz6Olm1Tu.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2021/03/18/zi4ir1iXv_1200x630__1.jpg",
+   "date": "2026-12-25T09:04:20+00:00"
+  },
+  {
+   "title": "Clima en Ciudad Autónoma de Buenos Aires hoy viernes 25 de diciembre: lluvia moderada y calor intenso",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-ciudad-autonoma-de-buenos-aires-hoy-viernes-25-de-diciembre-lluvia-moderada-y-calor-intenso/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/XSJGZBLAORA6FEXAYRVKFOG4DA.png?auth=cc001d7fefdd48dd68f54fadbacf604048d365584407d577e355309fca2d994e",
+   "date": "2026-12-25T09:03:46+00:00"
+  },
+  {
+   "title": "Clima en Tierra del Fuego hoy viernes 25 de diciembre: lluvia ligera y cielo muy nublado",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-tierra-del-fuego-hoy-viernes-25-de-diciembre-lluvia-ligera-y-cielo-muy-nublado/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/ALNAXCN2MFCOVEDJC4NHIE2DHA.png?auth=b8e68c932b83887d0ea353b7e9909b63a780c3d578fe33e278f6668ddde58490",
+   "date": "2026-12-25T09:03:30+00:00"
+  },
+  {
+   "title": "Por condiciones comerciales de Renfe: los mayores de 60 años pueden obtener un 25% de descuento en billetes AVE con la Tarjeta Dorada",
+   "link": "https://www.cronista.com/espana/actualidad-es/por-condiciones-comerciales-de-renfe-los-mayores-de-60-anos-pueden-obtener-un-25-de-descuento-en-billetes-ave-con-la-tarjeta-dorada/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/VZK3I2AMDVC5BJC7WCQWCSX3Q4.jpg?auth=8473a1b92d9f429dd765cb0e1b40753a25fa558a3f53e9ecacbff393bbb6c464&smart=true&width=1200&height=900",
+   "date": "2026-12-25T09:03:00+00:00"
+  },
+  {
+   "title": "Clima en Salta hoy viernes 25 de diciembre: lluvia moderada y calor",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-salta-hoy-viernes-25-de-diciembre-lluvia-moderada-y-calor/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/OUOYVH3ZE5GD3KYZJUL2ABYXDA.png?auth=26c5020cd52be170246c52bb3e09d11a29c73ffcbba717b5df93658ea452f1dc",
+   "date": "2026-12-25T09:02:58+00:00"
+  },
+  {
+   "title": "Clima en Misiones hoy viernes 25 de diciembre: calor extremo y algo de nubes",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-misiones-hoy-viernes-25-de-diciembre-calor-extremo-y-algo-de-nubes/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/ZWAF3CNXTNDLPNT7H7OX7X2PJY.png?auth=ecebfe81888140504ca4b5027d36f25e712d81ee5388e48d5250abebbe482199",
+   "date": "2026-12-25T09:02:21+00:00"
+  },
+  {
+   "title": "Clima en Formosa hoy viernes 25 de diciembre: cielo cubierto y calor extremo",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-formosa-hoy-viernes-25-de-diciembre-cielo-cubierto-y-calor-extremo/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/LEISLORTA5B3BFIYBNNUTGAYGA.png?auth=235ed9823a0aa821c64c0ddb0420b4823f30451b3cf38b170c28e3d0688c3052",
+   "date": "2026-12-25T09:01:48+00:00"
+  },
+  {
+   "title": "Clima en Chaco hoy viernes 25 de diciembre: calor extremo y cielo mayormente nublado",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-chaco-hoy-viernes-25-de-diciembre-calor-extremo-y-cielo-mayormente-nublado/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/F37XVZVDLNFLZF4VJ3GBI63BYM.png?auth=c087fe9ca7b5f1206cf0a2e24bf72214a91a9f7ac5e1bc896db14743741d06df",
+   "date": "2026-12-25T09:01:08+00:00"
+  },
+  {
+   "title": "De Montecristo al primer Spider-Man, las perlitas e historias desconocidas detrás de las series más recordadas",
+   "link": "https://www.lanacion.com.ar/espectaculos/series-de-tv/de-montecristo-al-primer-spider-man-las-perlitas-e-historias-desconocidas-detras-de-las-series-mas-nid25122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/PSOKZU2MGJDXROZFMC2J5LQ4LU.jpg?auth=58101fab8de03cb66b7a56dac7cbe191450f571ab549d273f2beb787f1b58b93&smart=true&width=2000&height=1333",
+   "date": "2026-12-25T09:01:00+00:00"
+  },
+  {
+   "title": "A menos de una hora de CABA: se aproxima el festejo del Año Nuevo Chino con entrada gratis y espectáculos de dragones en vivo",
+   "link": "https://www.cronista.com/informacion-gral/a-menos-de-una-hora-de-caba-se-aproxima-el-festejo-del-ano-nuevo-chino-con-entrada-gratis-y-espectaculos-de-dragones-en-vivo/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/ANSVS2X3INCNBFOT34QPTSWN2U.jpg?auth=a0f4d925843e6b1d8f8a786b4f1cd8dea0fbae27ca226b1fec10e60855df47b3&smart=true&width=1200&height=900",
+   "date": "2026-12-25T09:01:00+00:00"
+  },
+  {
+   "title": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
+   "link": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2024/04/13/93t-ptIci_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:24+00:00"
+  },
+  {
+   "title": "El tráiler de \"Bridgerton\" ya da que hablar: cuándo se estrena la nueva temporada",
+   "link": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/24/uBpwqGD2C_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:24+00:00"
+  },
+  {
+   "title": "Panorama Internacional: Lula da Silva, el gran equilibrista",
+   "link": "https://www.clarin.com/mundo/panorama-internacional-lula-da-silva-gran-equilibrista_0_8N9YzxPvfs.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/24/10lT2M-x5_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:24+00:00"
+  },
+  {
+   "title": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
+   "link": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/24/OfYbw8iZy_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:23+00:00"
+  },
+  {
+   "title": "De penthouses a unidades de dos ambientes fueron las estrellas del 2026",
+   "link": "https://www.clarin.com/arq/inmobiliario/penthouses-unidades-ambientes-estrellas-2026_0_kCg6eeiBFF.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/08/27/1NQ3ZWsMe_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:23+00:00"
+  },
+  {
+   "title": "El \"milagro\" de Angelina en Navidad: una bala perdida la hirió en la cabeza hace un año y ahora podrá celebrar con su familia, pero \"adentro\"",
+   "link": "https://www.clarin.com/policiales/milagro-angelina-navidad-bala-perdida-hirio-cabeza-hace-ano-ahora-podra-celebrar-familia-adentro_0_VV8w2CWERL.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/24/Z49TdT482_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:23+00:00"
+  },
+  {
+   "title": "iPhone 19, en duda: Apple prepara un cambio histórico para su teléfono estrella en 2027",
+   "link": "https://www.clarin.com/tecnologia/iphone-19-duda-apple-prepara-cambio-historico-telefono-estrella-2027_0_fksZylwPzW.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2025/09/18/Cnbpx304V_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:23+00:00"
+  },
+  {
+   "title": "Crece el uso de salas VIP en Argentina: qué aeropuertos lideran y cuándo hay más (o menos) gente",
+   "link": "https://www.clarin.com/viajes/crece-uso-salas-vip-argentina-aeropuertos-lideran-gente_0_ZJci0E6Dhy.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/24/U5jauZ_Sn_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:22+00:00"
+  },
+  {
+   "title": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
+   "link": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/24/-Iy0K3PJy_1200x630__1.jpg",
+   "date": "2026-12-25T09:00:22+00:00"
+  },
+  {
+   "title": "Persisten las demoras en la cosecha de los cultivos de la campaña fina, pero la de girasol avanza a una velocidad récord",
+   "link": "https://tn.com.ar/campo/2026/12/25/persisten-las-demoras-en-la-cosecha-de-la-campana-fina-pero-la-de-girasol-avanza-a-una-velocidad-record/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/5J5AAKE2AJAZXHKDZ7UQNGNCLU.jpg?auth=9b95527733d76aa7c042be08a155dc48b32be6409c0040a4396e243bcd568eb7",
+   "date": "2026-12-25T09:00:01+00:00"
+  },
+  {
+   "title": "El Gobierno prepara recorridas por las provincias durante el verano y sumará a los ministros al despliegue electoral",
+   "link": "https://tn.com.ar/politica/2026/12/25/el-gobierno-prepara-recorridas-por-las-provincias-durante-el-verano-y-sumara-a-los-ministros-al-despliegue-electoral/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/NSSR76TLZ5AQ7AZ27X6L36TM3A.jpg?auth=ecead290a9c37a8c7de348f6bc1a9424736d3a99ac37ca9a3ae8410af6cb804a",
+   "date": "2026-12-25T09:00:01+00:00"
+  },
+  {
+   "title": "Cuáles son los bonos en dólares que podría recomprar el Gobierno y cuanto podrían subir",
+   "link": "https://www.cronista.com/finanzas-mercados/cuales-son-los-bonos-en-dolares-que-podria-recomprar-el-gobierno-y-cuanto-podrian-subir/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/ZVAQUIZLBRAEHE7PAQUQOBBBQQ.png?auth=a0ab2b5ab5f51eefd5e071e5f1e0d1b4027ab5dfd3e1610af6af48ad97121c67&smart=true&width=1200&height=900",
+   "date": "2026-12-25T09:00:01+00:00"
+  },
+  {
+   "title": "Harry Potter: quiénes son los actores que interpretan a los personajes de la serie de HBO",
+   "link": "https://www.lanacion.com.ar/espectaculos/series-de-tv/harry-potter-quienes-son-los-actores-que-interpretan-a-los-personajes-de-la-serie-de-hbo-nid25122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/UEGQVX5VBRBYLC3BK7L6ZZZA3M.jpg?auth=a3f716d70aa451f8e6476e54197a8357567e5dfb4b72ce907d330692b86a68f9&smart=true&width=2000&height=1333",
+   "date": "2026-12-25T09:00:00+00:00"
+  },
+  {
+   "title": "El Gobierno llega a 2027 con más aire y las mismas dudas",
+   "link": "https://www.lanacion.com.ar/economia/el-gobierno-llega-a-2027-con-mas-aire-y-mismas-dudas-nid25122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/F76LGROBCZCNXNOGN3SOA5P7FQ.JPG?auth=2109e0b4fe0a7c72cccad20158dd2af399da147bf7669870e773338b9bffb1f8&smart=true&width=1333&height=889",
+   "date": "2026-12-25T09:00:00+00:00"
+  },
+  {
+   "title": "El estudio de fotografía de sus abuelos cerró luego de 60 años y hoy ella recupera las imágenes que sus vecinos creían perdidas",
+   "link": "https://tn.com.ar/sociedad/2026/12/25/el-estudio-de-fotografia-de-sus-abuelos-cerro-luego-de-60-anos-y-hoy-ella-recupera-las-imagenes-que-sus-vecinos-creian-perdidas/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/BB2QUNXKDNGY7E67I2G6BHS7JQ.jpg?auth=2320869d991152cac8961f09cfc3775e2251fa62d09daa0526c98d80385ca429",
+   "date": "2026-12-25T09:00:00+00:00"
+  },
+  {
+   "title": "Lluvia de dólares: a dónde van los u$s 136.000 millones del RIGI y los nuevos u$s 105.000 que esperan en puerta",
+   "link": "https://www.cronista.com/economia-politica/lluvia-de-dolares-a-donde-van-los-us-136000-millones-del-rigi-y-los-nuevos-us-105000-que-esperan-en-puerta/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/JW3QKLQ6RBASDM7NNDEYIOZKZU.jpeg?auth=6cfd5f50c43e192462e6bd822d7fe905418b0f18ef27969510686ae9c00216fb&smart=true&width=1200&height=900",
+   "date": "2026-12-25T09:00:00+00:00"
+  },
+  {
+   "title": "Durante 189 años los arqueólogos creyeron conocer la tumba de un faraón egipcio, pero la verdadera estaba bajo cinco metros de escombros",
+   "link": "https://muyinteresante.okdiario.com/historia/descubrimiento-camara-funeraria-faraon-sahura-piramide-abusir-egipto.html",
+   "source": "Muy Interesante",
+   "cat": "ciencia",
+   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/hallazgo-tumba-faraon-sahura-og.jpg",
+   "date": "2026-12-25T08:47:00+00:00"
+  },
+  {
+   "title": "Encuesta: el 66% de los argentinos está insatisfecho y el 60% cree que el país empeoró",
+   "link": "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/05ce58508ee9-0.webp",
+   "date": "2026-12-25T08:37:16+00:00"
+  },
+  {
+   "title": "Jake Paul volvió a perder por nocaut: esta vez ante el francés Cédric Doumbé en Dubái",
+   "link": "https://www.perfil.com/deportes/jake-paul-volvio-a-perder-por-nocaut-esta-vez-ante-el-frances-cedric-doumbe-en-dubai-aclq53u2jWvT",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/a12614627e9e-afp20261224e3dr3p3v1midresboxinguaecruiserpauldoumbe.webp",
+   "date": "2026-12-25T08:27:12+00:00"
+  },
+  {
+   "title": "Por qué se celebra la Navidad cada 25 de diciembre: la explicación histórica",
+   "link": "https://www.lanacion.com.ar/sociedad/por-que-se-celebra-la-navidad-cada-25-de-diciembre-la-explicacion-historica-nid25122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/FWQMSTK4HBAKHGE6UW727YFCGA.jpg?auth=68e36dfb1c0a24dbd9ca9623fdd74b0653fa34195a67422bc87f1826da506c60&smart=true&width=6000&height=4000",
+   "date": "2026-12-25T08:22:00+00:00"
+  },
+  {
+   "title": "Fue un ícono de Acapulco y quedó golpeado por los huracanes: el parque acuático frente a la playa que volverá en 2027",
+   "link": "https://www.cronista.com/mexico/actualidad-mx/fue-un-icono-de-acapulco-y-quedo-golpeado-por-los-huracanes-el-parque-acuatico-frente-a-la-playa-que-volvera-en-2027/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/4RJTJDCH3ZA3FKJGNE4DNWJENY.jpg?auth=5a807677c39147c83081203cc598e6fda9c22ac39da6be51c16166574d11a7b2&smart=true&width=1200&height=900",
+   "date": "2026-12-25T08:02:00+00:00"
   },
   {
    "title": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/",
    "source": "La Nación",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/UVZTTV2ZDZHLHIXW72RRZM6R5U.jpg?auth=358b273834b0ee2bb9ad1352e7279db42f52b4165051bdff40e3e650261c6d16&smart=true&width=3024&height=2016",
-   "date": "2026-12-25T02:14:32+00:00"
+   "image": "https://resizer.glanacion.com/resizer/v2/X6ROOE2KCJGSTOKWHXHQ4VL2S4.JPG?auth=4489efe528252a23f0dd5fac8c8d2058bacf811a5dcef71192aa436681329e92&smart=true&width=2000&height=1333",
+   "date": "2026-12-25T08:00:00+00:00"
   },
   {
-   "title": "Impactante show de drones en Hong Kong y Emiratos Árabes: así celebra la Navidad en el mundo",
-   "link": "https://www.lanacion.com.ar/el-mundo/impactante-show-de-drones-en-hong-kong-y-emiratos-arabes-asi-celebra-la-navidad-en-el-mundo-nid24122026/",
-   "source": "La Nación",
+   "title": "Clima en Ciudad de Buenos Aires: tormentas aisladas, ráfagas y una máxima de 28 grados en Navidad",
+   "link": "https://www.perfil.com/clima/como-estara-clima-en-caba-este-viernes-25-de-diciembre-akptO9G46QV4",
+   "source": "Perfil",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/7U4VH45K6RDRTDPYUPYKLI5MVU.jfif?auth=2d955e57d8fe78ecf5ff64719a85dbec3b34b7c43e3f52d343e80ca71693629e&smart=true&width=1600&height=1066",
-   "date": "2026-12-25T02:09:02+00:00"
+   "image": "https://media.perfil.com/prod/images/gm_preview/68866cce75d8-lluvias-intensas-2326428.webp",
+   "date": "2026-12-25T08:00:00+00:00"
   },
   {
-   "title": "Simmer lemon, cinnamon and cloves in a pot: what it does and how to make the mix at home",
-   "link": "https://www.cronista.com/en/lifestyle/simmer-lemon-cinnamon-and-cloves-in-a-pot-what-it-does-and-how-to-make-the-mix-at-home/",
+   "title": "Verano en Miramar: cuánto salen los alquileres, las carpas y las comidas para las vacaciones",
+   "link": "https://www.cronista.com/clase/break/verano-en-miramar-cuanto-salen-los-alquileres-las-carpas-y-las-comidas-para-las-vacaciones/",
    "source": "El Cronista",
    "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/ZV5PSP5GNBF7VOL4CTQSE5DARI.png?auth=b74ad4e5917c9aa98885b741e7e2c2e8535af6ccbfb5c80057fd4a45d2086d22&smart=true&width=1200&height=900",
-   "date": "2026-12-25T02:08:00+00:00"
+   "image": "https://www.cronista.com/resizer/v2/YL7SSES6D5BRJADIMWS24I3HJE.jpg?auth=68dab4041a294d7fbd924f2475205d682601993942599a309c3078a66a4afa5f&smart=true&width=1200&height=900",
+   "date": "2026-12-25T08:00:00+00:00"
   },
   {
-   "title": "Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno",
-   "link": "https://www.lanacion.com.ar/sociedad/violenta-pelea-entre-un-chofer-de-colectivo-y-un-pasajero-que-quiso-subir-sin-pagar-en-moreno-nid24122026/",
+   "title": "La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera con México",
+   "link": "https://www.lanacion.com.ar/estados-unidos/texas/la-ley-que-ya-se-aplica-en-texas-y-cambia-los-taxes-para-los-duenos-de-casas-en-la-frontera-con-nid24122026/",
    "source": "La Nación",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/ZLELAZH6RNFAJCTMFLQXPJDNPU.png?auth=b6fefe7452f4ee1116761e7e2b674529025e1be6df056a30c48f6cb89b3eeca3&smart=true&width=1167&height=745",
-   "date": "2026-12-25T02:03:03+00:00"
+   "image": "https://resizer.glanacion.com/resizer/v2/FFJRRCL7HBDABASLATHQSQHE2Q.png?auth=420d88b814bf98b08f549d40429ee0de0ee89523d6c6dbbc75deb4b8fe38b066&smart=true&width=2000&height=1333",
+   "date": "2026-12-25T07:43:00+00:00"
   },
   {
-   "title": "Un arroyo dividía su propiedad y encontró una solución ingeniosa: construyó un puente con seis durmientes de ferrocarril",
-   "link": "https://www.clarin.com/estados-unidos/arroyo-dividia-propiedad-encontro-solucion-ingeniosa-construyo-puente-durmientes-ferrocarril_0_ei5rGZCDu3.html",
-   "source": "Clarín",
+   "title": "Tucumán pasó una Navidad difícil: casi 51° de térmica, fuerte temporal, calles anegadas y cortes de luz",
+   "link": "https://www.perfil.com/sociedad/tucuman-paso-una-navidad-dificil-casi-51-de-termica-fuerte-temporal-calles-anegadas-y-cortes-de-luz-aCV6Q1o2PEoc",
+   "source": "Perfil",
    "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/12/19/8gO0X8pwp_1200x630__1.jpg",
-   "date": "2026-12-25T01:18:14+00:00"
+   "image": "https://media.perfil.com/prod/images/gm_preview/acfdc8906e82-mixcollage-25-dec-2026-02-32-am-2266.webp",
+   "date": "2026-12-25T07:01:55+00:00"
   },
   {
-   "title": "A boost for farmworkers: New Jersey minimum wage will hit $15 an hour for the first time on Jan. 1, 2027",
-   "link": "https://www.cronista.com/en/finance/a-boost-for-farmworkers-new-jersey-minimum-wage-will-hit-15-an-hour-for-the-first-time-on-jan-1-2027/",
+   "title": "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones y temperaturas de 40 grados",
+   "link": "https://www.lanacion.com.ar/economia/campo/pronostico-el-2027-llegara-con-lluvias-superiores-a-los-100-milimetros-en-algunas-regiones-y-nid24122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/AYPKTLT26FAIJP3ACO672Q6PBQ.png?auth=7a6d6d402378bc3dde2bfe31f6988cf633bb41c07c817de36a01779441a5eee8&smart=true&width=1144&height=858",
+   "date": "2026-12-25T07:00:59+00:00"
+  },
+  {
+   "title": "Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027",
+   "link": "https://www.lanacion.com.ar/estados-unidos/washington/cambian-los-beneficios-para-los-trabajadores-de-amazon-a-partir-del-1-de-enero-de-2027-nid24122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/TF6RJQVI6VFLRG3YVPMGBTJLFU.jpg?auth=eaba600cf0d30872d7a2eac69855799ddabeb7917bbc621450486e9f07b0a8ae&smart=true&width=2000&height=1331",
+   "date": "2026-12-25T06:43:00+00:00"
+  },
+  {
+   "title": "En la Pequeña Habana de Miami pocos cubanos quieren hablar del pulso con EE.UU.: “Cuba está imposible”",
+   "link": "https://www.lanacion.com.ar/estados-unidos/florida/en-la-pequena-habana-de-miami-pocos-cubanos-quieren-hablar-del-pulso-con-eeuu-cuba-esta-imposible-nid23122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/EM6Z67H6DNGKJKRTKF7LB3FC34.jpg?auth=62c8446989dbfe2830aed9e8f621d451a2df87e0868fb954621c47d3475f32e7&smart=true&width=2000&height=1333",
+   "date": "2026-12-25T06:00:00+00:00"
+  },
+  {
+   "title": "Enamoró a varias generaciones. Su ombligo generó discusiones, atravesó la muerte de su hijo por sobredosis y a los 95 quiere seguir actuando",
+   "link": "https://www.lanacion.com.ar/revista-hola/enamoro-a-varias-generaciones-su-ombligo-genero-discusiones-atraveso-la-muerte-de-su-hijo-por-nid24122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/HO5AGOCDRBCYLHKKVCG5TWTMKQ.jpg?auth=dac9f0322031e9b39d0d0770bb7f894efc5367418df44ced5b10941edf56e9bf&smart=true&width=2000&height=1333",
+   "date": "2026-12-25T06:00:00+00:00"
+  },
+  {
+   "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+   "link": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733d/live/a49b50d0-fd71-11f1-877b-65256a03e0ed.jpg",
+   "date": "2026-12-25T04:58:43+00:00"
+  },
+  {
+   "title": "Escaso \"ánimo navideño\" para Caputo: su saludo generó centenares de respuestas lapidarias",
+   "link": "https://www.perfil.com/politica/escaso-animo-navideno-para-caputo-su-saludo-genero-centenares-de-respuestas-lapidarias-af7qW0M3VbVu",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/41585225c9ea-captura-de-pantalla-2026-12-25-010653.webp",
+   "date": "2026-12-25T04:17:02+00:00"
+  },
+  {
+   "title": "La carne de cerdo desplaza a otras opciones en Navidad y su consumo logra niveles récord en Argentina",
+   "link": "https://www.perfil.com/sociedad/la-carne-de-cerdo-desplaza-a-otras-opciones-en-navidad-y-su-consumo-logra-niveles-record-en-argentina-aB74e3d1oQKv",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/9c05c7476420-captura-de-pantalla-2026-12-25-003119.webp",
+   "date": "2026-12-25T03:29:15+00:00"
+  },
+  {
+   "title": "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este viernes 25 de diciembre",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-25-de-diciembre/",
    "source": "El Cronista",
    "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/Y2EZ54YMZFA7NEBOFQ725YQ5QQ.png?auth=1cfd1a1aef75705af11791a9eefc31a96ed0979e885b060d951acee337fa65f5&smart=true&width=1200&height=900",
-   "date": "2026-12-25T01:11:00+00:00"
+   "image": "https://www.cronista.com/resizer/v2/V2FFGAQEFFFDFESO6FLKPMUFKI.jpeg?auth=56620ddced96e53e64badcf5eca0e9fcf8012d2ed8bd4b2121e30c1e718068f8&smart=true&width=1200&height=900",
+   "date": "2026-12-25T03:00:00+00:00"
   },
   {
-   "title": "Horóscopo de hoy, viernes 25 de diciembre: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-hoy-viernes-25-diciembre-predicciones-salud-amor-dinero_0_3n824suxJO.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/Fpk73rLHR_1200x630__1.jpg",
-   "date": "2026-12-25T01:05:14+00:00"
-  },
-  {
-   "title": "Putting plastic bottles of water in the freezer: what it’s for and why experts recommend it",
-   "link": "https://www.cronista.com/en/lifestyle/putting-plastic-bottles-of-water-in-the-freezer-what-its-for-and-why-experts-recommend-it/",
+   "title": "Dólar blue hoy: a cuánto cotiza este viernes 25 de diciembre con el MEP y el CCL",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-viernes-25-de-diciembre-con-el-mep-y-el-ccl/",
    "source": "El Cronista",
    "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/QYVGQUVDFJAEJNMHMQ5L55ABTQ.png?auth=b184f8ca13309ef86df1853de60836b4dd44b54ab9003f33ad4b3bd93ffbfdc3&smart=true&width=1200&height=900",
-   "date": "2026-12-25T01:01:00+00:00"
+   "image": "https://www.cronista.com/resizer/v2/7SDAA6JGBFF4VMKND7JAZ7WEP4.jpg?auth=4c72478fca01a1e73e7b9697e1581e5c9f7967627d7a57315e5b2ead4e6ea8b7&smart=true&width=1200&height=900",
+   "date": "2026-12-25T03:00:00+00:00"
   },
   {
-   "title": "Mercurio entra en Capricornio: por qué será un buen momento para tomar decisiones y qué le espera a cada signo",
-   "link": "https://www.clarin.com/astrologia/mercurio-entra-capricornio-buen-momento-tomar-decisiones-espera-signo_0_t0rjvLHMVr.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2025/11/13/-Bl2R2w9b_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:14+00:00"
-  },
-  {
-   "title": "Horóscopo Piscis de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_llwbA1UZZn.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/CARw9hXRq_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:08+00:00"
-  },
-  {
-   "title": "Horóscopo Capricornio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_eNh8pglCjq.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/oBXiT9egH_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:07+00:00"
-  },
-  {
-   "title": "Horóscopo Acuario de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_NqP0nZaxBZ.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/3aUZrbf7g_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:07+00:00"
-  },
-  {
-   "title": "Horóscopo Escorpio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-escorpio-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_3WV40lml7a.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/ue6e-5xau_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:06+00:00"
-  },
-  {
-   "title": "Horóscopo Sagitario de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-sagitario-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_5I8kOs2dgD.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/YS7h77-K__1200x630__1.jpg",
-   "date": "2026-12-25T01:00:06+00:00"
-  },
-  {
-   "title": "Horóscopo Libra de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-libra-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_D9DKqGjzUA.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/Bp8SjAzWu_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:05+00:00"
-  },
-  {
-   "title": "Horóscopo Leo de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-leo-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_rKJNyEMJLK.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/zI-W-dBTY_1200x630__1.jpg",
-   "date": "2026-12-25T01:00:03+00:00"
-  },
-  {
-   "title": "La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la NBA",
-   "link": "https://www.lanacion.com.ar/deportes/basquetbol/la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lavecchia-y-toda-la-accion-de-la-nba-nid24122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/G3HOSR5LJVGWHBRCFVLUCJ6RUM.jpg?auth=989ba02a637cffd5d934c0feb3e01f18f19c0cc5e8fa0e161aebb2c9b997dc34&smart=true&width=2000&height=1333",
-   "date": "2026-12-25T00:56:15+00:00"
-  },
-  {
-   "title": "El impacto en las redes sociales: la entrevista con Pedro Rosemblat generó el pico más alto de menciones a Javier Milei en 2026",
-   "link": "https://www.lanacion.com.ar/politica/el-impacto-en-las-redes-sociales-la-entrevista-con-pedro-rosemblat-genero-el-pico-mas-alto-de-nid24122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/PPMSASPEZNERJLOEBPCV3Y7M7E.JPG?auth=9faa4610feba6e794aa5154baec77617250bb07677c7b28f49b4f8190cab2306&smart=true&width=946&height=552",
-   "date": "2026-12-25T00:49:34+00:00"
-  },
-  {
-   "title": "Neither baking soda nor bleach: the product that helps remove yellow stains from white T-shirts",
-   "link": "https://www.cronista.com/en/lifestyle/neither-baking-soda-nor-bleach-the-product-that-helps-remove-yellow-stains-from-white-t-shirts/",
+   "title": "Boil pepper, cinnamon, and lemon peel: what it’s good for and how to make the mix at home",
+   "link": "https://www.cronista.com/en/lifestyle/boil-pepper-cinnamon-and-lemon-peel-what-its-good-for-and-how-to-make-the-mix-at-home/",
    "source": "El Cronista",
    "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/E3ML2WRYWNGMVGGPBOSYO26YG4.png?auth=272ec28db9b6febf952d84d51d6b354f14b17f276a731254dae4309137409c09&smart=true&width=1200&height=900",
-   "date": "2026-12-25T00:49:00+00:00"
+   "image": "https://www.cronista.com/resizer/v2/XJBT33NIYBF6JKKSXPZCFXFHSY.png?auth=ca07b2a69eb02269495535eaa0a82505d1b41db58303096c4cc098813674a9be&smart=true&width=1200&height=900",
+   "date": "2026-12-25T02:58:00+00:00"
   },
   {
-   "title": "Qué dijo Mauricio Pochettino en medio de la grave crisis de Manchester United y el crack que le sugirieron",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/que-dijo-mauricio-pochettino-en-medio-de-la-grave-crisis-de-manchester-united-y-el-crack-que-le-nid24122026/",
-   "source": "La Nación",
+   "title": "What New Jersey law says about child support: Parents must keep supporting children after 18 if this requirement is met",
+   "link": "https://www.cronista.com/en/today/what-new-jersey-law-says-about-child-support-parents-must-keep-supporting-children-after-18-if-this-requirement-is-met/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/O7XNULOLSJCVTAU22BXHW33ORU.jpg?auth=264f6bceabee143c58dadd7be8f04a54888eadba09c51b64f6471500920d0881&smart=true&width=1200&height=900",
+   "date": "2026-12-25T02:41:00+00:00"
+  },
+  {
+   "title": "Navidad solidaria en Congreso: comida y afecto para miles de personas, muchas en situación de calle",
+   "link": "https://www.perfil.com/actualidad/navidad-solidaria-en-congreso-comida-y-afecto-para-miles-de-personas-muchas-en-situacion-de-calle-ayMjK9W2OnSK",
+   "source": "Perfil",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/4226YBLP7BF5PIVW3P2V35CQOA.JPG?auth=f4eec3ecfbe2e6ac5be68f261c81390cdd9e433cfb0a0356ce6a2cdd9af05c15&smart=true&width=3380&height=2254",
-   "date": "2026-12-25T00:39:32+00:00"
+   "image": "https://media.perfil.com/prod/images/gm_preview/6e0379b3a3cf-captura-de-pantalla-2026-12-24-225028.webp",
+   "date": "2026-12-25T02:36:58+00:00"
   },
   {
    "title": "León XIV pidió recuperar la solidaridad en un mundo atravesado por las guerras: \"Compartir con los demás\"",
    "link": "https://www.perfil.com/sociedad/leon-xiv-pidio-recuperar-la-solidaridad-en-un-mundo-atravesado-por-las-guerras-compartir-con-los-demas-a1NFl2m2hESI",
    "source": "Perfil",
    "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/821a7a6ab65f-afp20261224e3dr3pqv1highresvaticanreligionchristmasmass.webp",
+   "image": "https://media.perfil.com/prod/images/gm_preview/56e58405d25e-papa.webp",
    "date": "2026-12-25T00:30:22+00:00"
-  },
-  {
-   "title": "La AFA volvió a aumentar las entradas: ir a la cancha en 2027 le ganó a la inflación",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/la-afa-volvio-a-aumentar-las-entradas-ir-a-la-cancha-en-2027-le-gano-a-la-inflacion-nid24122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/TZ5U3OZ3EJFMDKJYWCBYD7UT64.jpg?auth=42f6d7500c7e40110dfa648512caec6335381dcc616df3d485a5e7790108dfe6&smart=true&width=1600&height=1200",
-   "date": "2026-12-25T00:28:40+00:00"
-  },
-  {
-   "title": "La ley firmada por Trump que otorga fondos clave para el control migratorio y las operaciones del ICE y la CBP en EE.UU.",
-   "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-firmada-por-trump-que-otorga-fondos-clave-para-el-control-migratorio-y-las-operaciones-del-nid24122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/CRRW277JRFFQZI4BSRQZ7IESYU.jpg?auth=6a7a417ef000f6eabb6cff29b6d386edcf5bee15951f02ea7123d719c615a5c9&smart=true&width=2000&height=1333",
-   "date": "2026-12-25T00:28:00+00:00"
   },
   {
    "title": "Con una frase de León XIV, la Iglesia le envió un mensaje de Navidad a Milei: “Diálogo y encuentro”",
@@ -202,30 +418,6 @@
    "date": "2026-12-25T00:22:06+00:00"
   },
   {
-   "title": "Franco Colapinto y el emotivo mensaje a su mentor: “Llegué a ser uno de los pilotos de la Fórmula 1 gracias a vos”",
-   "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-y-el-emotivo-mensaje-a-su-mentor-llegue-a-ser-uno-de-los-pilotos-de-la-formula-1-nid24122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/6TRU7VNCWBCTJPAPORME2KUCEE.png?auth=bd77ce5340c4084d5744b508986a2f29b2dcabfaad500d34748adfbeda1d35bb&smart=true&width=898&height=599",
-   "date": "2026-12-25T00:12:32+00:00"
-  },
-  {
-   "title": "Marian Rojas Estapé pone el foco en los matices que perdemos de vista con frecuencia en los vínculos",
-   "link": "https://www.lanacion.com.ar/sociedad/marian-rojas-estape-pone-el-foco-en-los-matices-que-perdemos-de-vista-con-frecuencia-en-los-vinculos-nid24122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/BA4FISF7JFC6NM5RXWYG6UXXG4.JPG?auth=76f7a1ef9ae6b8c144d927f87cede7b3fa1cc76d2d45310a01a197067419d513&smart=true&width=2000&height=1335",
-   "date": "2026-12-25T00:00:00+00:00"
-  },
-  {
-   "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
-   "link": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-   "date": "2026-12-24T23:59:07+00:00"
-  },
-  {
    "title": "Milei, Bullrich, Villarruel, Macri y Kicillof saludaron a los argentinos por Navidad y dejaron guiños para 2027",
    "link": "https://www.perfil.com/politica/milei-villarruel-macri-y-kicillof-saludaron-a-los-argentinos-por-navidad-y-dejaron-guinos-para-2027-a3cFM6V511X5",
    "source": "Perfil",
@@ -234,156 +426,12 @@
    "date": "2026-12-24T23:47:04+00:00"
   },
   {
-   "title": "Wrapping plant bases with aluminum foil: what it does and when to use it",
-   "link": "https://www.cronista.com/en/lifestyle/wrapping-plant-bases-with-aluminum-foil-what-it-does-and-when-to-use-it/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/PMO55CBGQVDJVBBKQUFYAOWR7I.png?auth=14e45748d0de4dba4b0247abd40471022df1c6510012d75a604d923407535003&smart=true&width=1200&height=900",
-   "date": "2026-12-24T23:39:00+00:00"
-  },
-  {
-   "title": "Dólar hoy y dólar blue hoy: cuál es la cotización del jueves 24 de diciembre minuto a minuto",
-   "link": "https://www.cronista.com/finanzas-mercados/dolar-hoy-y-dolar-blue-hoy-cual-es-la-cotizacion-del-jueves-24-de-diciembre-minuto-a-minuto/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/ENLN6MXAHFHBFPPHDSH77IB2WM.jpg?auth=139579cfbbed5a82bf73ead466ebdcd581850b5432b1f0179c7ddab6378002db&smart=true&width=1200&height=900",
-   "date": "2026-12-24T23:31:46+00:00"
-  },
-  {
-   "title": "Tres Cruces prevé hasta 1.100 servicios este jueves",
-   "link": "https://www.cronista.com/uruguay/actualidad-uy/tres-cruces-preve-hasta-1100-servicios-este-jueves/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/VZNRYHVQQ5AEFFY4AKDKEMA6IQ.jpg?auth=af4578f2d1eb8d66e7de9f6060da965720b6c3252ac863f35899fd66029dd6f2&smart=true&width=1200&height=900",
-   "date": "2026-12-24T23:24:55+00:00"
-  },
-  {
-   "title": "OSE propone ajuste del 6,5% para la mayoría de los usuarios en 2027",
-   "link": "https://www.cronista.com/uruguay/actualidad-uy/ose-propone-ajuste-del-65-para-la-mayoria-de-los-usuarios-en-2027/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/E37QB3NJYZAFBJXJRGPCWP36MM.jpg?auth=018bbd859580218544761df6b08f0f848db9f4758ac3cfc0e78a0daaf640ab41&smart=true&width=1200&height=900",
-   "date": "2026-12-24T23:16:12+00:00"
-  },
-  {
-   "title": "Luisana Lopilato se reunió con sus hermanos y sus papás para adelantar la Navidad: las fotos familiares",
-   "link": "https://tn.com.ar/show/famosos/2026/12/24/luisana-lopilato-se-reunio-con-sus-hermanos-y-sus-papas-para-adelantar-la-navidad-las-fotos-familiares/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/K6UKZ3DG25HUTL73VVNLMMMV4Q.jpg?auth=fe3f306bc787f8f888fa6646576a5e382265eb60a728eb8b7ba88b62c68e61de",
-   "date": "2026-12-24T23:15:17+00:00"
-  },
-  {
-   "title": "Golpearon y maniataron a un científico crítico del ajuste de Milei y lo llamaron “superkirchnerista”",
-   "link": "https://www.perfil.com/ciencia-y-tecnologia/golpearon-y-maniataron-a-un-cientifico-critico-del-ajuste-de-milei-y-lo-llamaron-superkirchnerista-aHKfo7Q1iwRN",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/44d7540bf373-viernes-28-de-noviembre-de-2025-2026-12-24t183907473.webp",
-   "date": "2026-12-24T23:03:46+00:00"
-  },
-  {
-   "title": "Under Civil Code Section 834, trees that grow on the boundary between two properties belong to both neighbors in California",
-   "link": "https://www.cronista.com/en/today/under-civil-code-section-834-trees-that-grow-on-the-boundary-between-two-properties-belong-to-both-neighbors-in-california/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/JRAX5646I5EOHAUTEORQKCANTU.png?auth=0d71ccf052f1762ec060718be2cf5d58217d83ad75e200d186e40a4f4b76e7b7&smart=true&width=1200&height=900",
-   "date": "2026-12-24T23:03:00+00:00"
-  },
-  {
-   "title": "Tras las nuevas declaraciones de Milei sobre $LIBRA, Esteban Paulón ampliará el pedido de juicio político",
-   "link": "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/56af27185e88-javier-milei-17062026-2262768.webp",
-   "date": "2026-12-24T23:00:27+00:00"
-  },
-  {
-   "title": "De las empresas sin humanos al casamiento de las IA",
-   "link": "https://www.perfil.com/opinion/de-las-empresas-sin-humanos-al-casamiento-de-las-ia-aS3E85W8jwEQ",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/4278f70c6a1b-openia-2289366.webp",
-   "date": "2026-12-24T22:59:40+00:00"
-  },
-  {
-   "title": "“Seguirán siendo británicas mientras ustedes quieran”: el mensaje navideño del Reino Unido por Malvinas",
-   "link": "https://www.perfil.com/internacional/seguiran-siendo-britanicas-mientras-ustedes-quieran-el-mensaje-navideno-del-reino-unido-por-malvinas-a8gry4d8GZOU",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/c7ecf7bf205f-5569504098870447f7126k.webp",
-   "date": "2026-12-24T22:59:13+00:00"
-  },
-  {
-   "title": "Una causa por juego clandestino involucra al hijo del presidente de Rosario Central: secuestraron su auto y entregó el celular",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/24/una-causa-por-juego-clandestino-involucra-al-hijo-del-presidente-de-rosario-central-secuestraron-su-auto-y-entrego-el-celular/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/XADOSH6HN5HJRBYJ6YZGXWALIE.jpg?auth=96ee53354fa9aae2d9bc6db57b4168a74973f87f38fa857a1c484670b8ab6fcf",
-   "date": "2026-12-24T22:53:29+00:00"
-  },
-  {
-   "title": "Plazo fijo: cuánto rinde invertir $7.000.000 a 30 días y cuáles son las tasas de interés de los bancos",
-   "link": "https://tn.com.ar/economia/2026/12/24/plazo-fijo-cuanto-rinde-invertir-7000000-a-30-dias-y-cuales-son-las-tasas-de-interes-de-los-bancos/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/PHHBQQI6GVDZXACXAA2OUVR4YU.jpg?auth=71f97057139b8c3c1896d2592687a40be2f175c6c78f526a46bc323299a485f4",
-   "date": "2026-12-24T22:51:21+00:00"
-  },
-  {
-   "title": "El caso de Denisse en Chaco: imputaron a cinco integrantes de la escuela a la que iba la adolescente",
-   "link": "https://tn.com.ar/policiales/2026/12/24/el-caso-de-denisse-en-chaco-imputaron-a-cinco-integrantes-de-la-escuela-a-la-que-iba-la-adolescente/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/JXB34ZF5XJGNBBBVDBNFEDSNNU.PNG?auth=0652c14ad76748cd5b9fd61f72fcd6c35fbf177bf149b86625d0319ec8214b5d",
-   "date": "2026-12-24T22:50:53+00:00"
-  },
-  {
-   "title": "Quién es Catherine Pollard, la primera mujer al frente de la ONU y que tendrá un interinato de dos meses",
-   "link": "https://www.perfil.com/internacional/quien-es-catherine-pollard-la-primera-mujer-al-frente-de-la-onu-a50-bgd-askGt7x07shZ",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/b639f0fa6cd1-mixcollage-24-dec-2026-04-46-pm-1887.webp",
-   "date": "2026-12-24T22:45:32+00:00"
-  },
-  {
-   "title": "El hermano de Mauro Icardi rompió el silencio tras el embarazo de la China Suárez: \"Es una buena noticia\"",
-   "link": "https://www.perfil.com/entretenimiento/el-hermano-de-mauro-icardi-rompio-el-silencio-tras-el-embarazo-de-la-china-suarez-es-una-buena-noticia-aeOHZ1X6K9bM",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/272cfde0c655-texto-del-parrafo-2026-12-24t190300266.webp",
-   "date": "2026-12-24T22:43:14+00:00"
-  },
-  {
-   "title": "El papa León XIV celebró la misa de Nochebuena en el Vaticano: “Que la paz de la Navidad crezca y se extienda por todo el mundo”",
-   "link": "https://tn.com.ar/internacional/2026/12/24/el-papa-leon-xiv-celebra-la-misa-de-nochebuena-en-el-vaticano/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/GYCCMYSB7NBZBOUNHBBVECM7CU.JPG?auth=c6e8c35419aa3937cd47cc29c6984877ea7d71fbec349d94a018539b7cf07a1c",
-   "date": "2026-12-24T22:35:25+00:00"
-  },
-  {
-   "title": "El Gobierno pagó USD 332 millones al FMI en Navidad y enfrenta vencimientos por más de USD 28.000 millones en 2027",
-   "link": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/29d686d6da85-luis-caputo-con-kristalina-georgieva-2347212.webp",
-   "date": "2026-12-24T22:33:05+00:00"
-  },
-  {
    "title": "Faustino Oro dona su Olimpia de Oro: el descargo",
    "link": "https://www.ole.com.ar/poli/faustino-oro-premio-olimpia-dona_0_ma0OVr7NgS.html",
    "source": "Olé",
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2026/09/24/ilN1RmTMP_1200x630__1.jpg",
    "date": "2026-12-24T22:23:44+00:00"
-  },
-  {
-   "title": "Faustino Oro publicó un mensaje tras el escándalo de los premios Olimpia y anunció que donará la estatuilla",
-   "link": "https://tn.com.ar/deportes/polideportivo/2026/12/24/faustino-oro-publico-un-mensaje-tras-el-escandalo-de-los-premios-olimpia-y-anuncio-que-donara-la-estatuilla/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/NG2BNASOMRGNPO5XFAXDTAOA2Q.jpg?auth=8a42b68eff88b47950f20414d32cc4842cdd259d140431e2c1d9bc2bac5a7d92",
-   "date": "2026-12-24T22:23:24+00:00"
   },
   {
    "title": "Los hinchas votaron: quién fue el MVP de River en el año",
@@ -400,14 +448,6 @@
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2026/11/26/8a3PZmlZx_1200x630__1.jpg",
    "date": "2026-12-24T22:10:01+00:00"
-  },
-  {
-   "title": "“A partir de ahora somos cuatro”: Valentín Barco y Yaz Jáureguy anunciaron que esperan su segundo hijo",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/24/a-partir-de-ahora-somos-cuatro-valentin-barco-y-yaz-jaureguy-anunciaron-que-esperan-su-segundo-hijo/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/J2EPOJHQFRHGXLVAPOTYN4RS6Y.png?auth=9ded26dfc9ba5fa608ea1e929f0b65d8aa1f386cbbf3cd36b27442af1b5a0407",
-   "date": "2026-12-24T22:08:06+00:00"
   },
   {
    "title": "Con fecha confirmada, así será el inicio de la pretemporada de River",
@@ -442,18 +482,18 @@
    "date": "2026-12-24T21:28:09+00:00"
   },
   {
-   "title": "El emotivo recuerdo a Fernando Confessore y Javier Lozano al aire de TN: “Siempre en nuestros corazones”",
-   "link": "https://tn.com.ar/show/television/2026/12/24/el-emotivo-recuerdo-de-fernando-confessore-y-javier-lozano-al-aire-de-tn-siempre-en-nuestro-corazones/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/66UCCR2MCFBMDAX4ECQA6Q2SZ4.PNG?auth=f12ed8070431527422e2ff4f489df9adde678877bf884fac9ea8f3f72fd32521",
-   "date": "2026-12-24T21:26:39+00:00"
-  },
-  {
    "title": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
    "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
    "source": "Ámbito",
    "cat": "argentina",
+   "image": "https://media.ambito.com/p/62d8904ab66296f23a4486b9627bcb14/adjuntos/239/imagenes/043/558/0043558060/industria-horno-gas-fundicion.png",
+   "date": "2026-12-24T21:16:35+00:00"
+  },
+  {
+   "title": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
+   "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
+   "source": "Ámbito Economía",
+   "cat": "economia",
    "image": "https://media.ambito.com/p/62d8904ab66296f23a4486b9627bcb14/adjuntos/239/imagenes/043/558/0043558060/industria-horno-gas-fundicion.png",
    "date": "2026-12-24T21:16:35+00:00"
   },
@@ -472,14 +512,6 @@
    "cat": "argentina",
    "image": "https://media.ambito.com/p/b345c74b8b004b37f2f3e29de42e5d1a/adjuntos/239/imagenes/043/094/0043094534/1200x675/smart/javier-milei-olivos.jpg",
    "date": "2026-12-24T21:08:50+00:00"
-  },
-  {
-   "title": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
-   "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
-   "source": "Ámbito Economía",
-   "cat": "economia",
-   "image": "https://media.ambito.com/p/62d8904ab66296f23a4486b9627bcb14/adjuntos/239/imagenes/043/558/0043558060/industria-horno-gas-fundicion.png",
-   "date": "2026-12-24T21:06:00+00:00"
   },
   {
    "title": "El mercado de River: la joya de selección que sigue firme en carpeta",
@@ -568,14 +600,6 @@
    "cat": "argentina",
    "image": "https://media.ambito.com/p/51b5011f2b0b45202691a9ab1248cfbf/adjuntos/239/imagenes/043/855/0043855061/1200x675/smart/comercio-barrio-futuro-digital.jpg",
    "date": "2026-12-24T19:49:00+00:00"
-  },
-  {
-   "title": "La Nochebuena de Javier Milei: en Olivos, sin actos públicos ni agenda oficial",
-   "link": "https://tn.com.ar/politica/2026/12/24/javier-milei-pasara-nochebuena-y-navidad-en-olivos-sin-actos-publicos-ni-agenda-oficial/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/EYMQWX7OOFB47GXDSRUTY5T5F4.jpg?auth=97d44d045cbe90ce5960f15e932368be3ded346cadc34730402ad80e33ac48ef",
-   "date": "2026-12-24T19:23:38+00:00"
   },
   {
    "title": "Devolución del 30% del dólar tarjeta: cómo deducirla del Impuesto a las Ganancias y pedirla a través de ARCA",
@@ -818,14 +842,6 @@
    "date": "2026-12-24T10:34:38+00:00"
   },
   {
-   "title": "Descubren un fascinante cocodrilo marino que vivió hace 135 millones de años, tenía los dientes inclinados hacia delante y cazaba como un pez espada",
-   "link": "https://muyinteresante.okdiario.com/ciencia/descubren-cocodrilo-marino-135-millones-anos-colombia-supkwa-santanderensis.html",
-   "source": "Muy Interesante",
-   "cat": "ciencia",
-   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/recreacion-supkwa-og.jpg",
-   "date": "2026-12-24T10:25:00+00:00"
-  },
-  {
    "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
    "link": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -840,14 +856,6 @@
    "cat": "mundo",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2aa0/live/9b5a8b70-feee-11f1-857b-116d6e26972c.png",
    "date": "2026-12-24T09:13:33+00:00"
-  },
-  {
-   "title": "Una goleta desapareció hace 114 años con 5.000 árboles de Navidad a bordo y parte de su cargamento sigue intacto bajo el agua",
-   "link": "https://muyinteresante.okdiario.com/historia/barco-hundido-1912-arboles-navidad-lago-michigan-rouse-simmons.html",
-   "source": "Muy Interesante",
-   "cat": "ciencia",
-   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/goleta-arboles-navidad-og.jpg",
-   "date": "2026-12-24T09:04:00+00:00"
   },
   {
    "title": "Rudi Dolezal, videasta de Queen: la relación con la banda, su amistad con Freddie Mercury y el emotivo recuerdo del último clip de la banda",
@@ -880,14 +888,6 @@
    "cat": "mundo",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/356b/live/39eb8170-ffcd-11f1-9484-dde0a23ac515.jpg",
    "date": "2026-12-24T04:43:24+00:00"
-  },
-  {
-   "title": "Dólar blue hoy: a cuánto cotiza este jueves 24 de diciembre con el MEP y el CCL",
-   "link": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-jueves-24-de-diciembre-con-el-mep-y-el-ccl/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/7SDAA6JGBFF4VMKND7JAZ7WEP4.jpg?auth=4c72478fca01a1e73e7b9697e1581e5c9f7967627d7a57315e5b2ead4e6ea8b7&smart=true&width=1200&height=900",
-   "date": "2026-12-24T03:00:00+00:00"
   },
   {
    "title": "Lo que se dice en las mesas: el Gobierno cierra el año como si hubiera ganado el Gordo y la city hace sus apuestas",
