@@ -1,181 +1,453 @@
 {
- "updated": "2026-12-28T01:27:11.695279+00:00",
+ "updated": "2026-12-28T08:34:30.375287+00:00",
  "items": [
   {
-   "title": "Arsenal empató ante Palace en la Premier",
-   "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17680892/arsenal-empate-crystal-palace-fecha-17-premier-league",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764713_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T02:12:46+00:00"
+   "title": "Donald Trump afirma que EE.UU. lanzó un \"ataque de precisión\" contra Cuba",
+   "link": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7254/live/72f9a950-028f-11f2-8618-17d6bf156cc2.jpg",
+   "date": "2026-12-28T08:34:01+00:00"
   },
   {
-   "title": "Man. United ganó y le escapó al fondo de la tabla",
-   "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17680393/manchester-united-nottingham-forest-premier-league",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764625_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T02:12:46+00:00"
-  },
-  {
-   "title": "Con tres de Joao Pedro, Chelsea venció a Coventry",
-   "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17680124/video-triplete-joao-pedro-coventry-city-vs-chelsea-premier-league",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764587_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T02:12:46+00:00"
-  },
-  {
-   "title": "City venció a Newcastle y acecha al Arsenal",
-   "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17678596/manchester-city-vencio-newcastle-premier-league-boxing-day",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764428_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T02:12:46+00:00"
-  },
-  {
-   "title": "Los puestos que quiere Ponzio para reforzar a River en 2027",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17681479/river-puestos-que-quiere-ponzio-refuerzos-2027",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764793_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T01:49:55+00:00"
-  },
-  {
-   "title": "La primera salida que podría tener River de cara a 2027",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17681526/river-primera-salida-de-cara-a-2027-mauro-arambarri",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764804_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T01:49:55+00:00"
-  },
-  {
-   "title": "River, el más convocante del mundo en 2026",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17678701/river-fue-el-club-mas-convocante-del-mundo-en-2026",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0418%2Fr1480551_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T01:43:48+00:00"
-  },
-  {
-   "title": "Mac Allister marcó en el empate de Liverpool",
-   "link": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17678151/video-gol-alexis-mac-allister-liverpool-vs-hull-city-premier-league-boxing-day",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764372_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T01:43:48+00:00"
-  },
-  {
-   "title": "El pez de aguas frías que se destaca por concentrar ácidos grasos omega-3, vitamina D, B12 y selenio",
-   "link": "https://www.lanacion.com.ar/salud/nutricion/salmon-salvaje-o-de-criadero-cual-conviene-elegir-y-que-efectos-tiene-en-el-cuerpo-nid18122026/",
+   "title": "Estados Unidos lanzó una operación militar en La Habana contra objetivos militares del régimen cubano",
+   "link": "https://www.lanacion.com.ar/politica/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-nid28122026/",
    "source": "La Nación",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/Q7Y7AXWMCVC2JMG3DIKYFEV6P4.jpg?auth=91416824f09d3848ffbad3ded2020db603e566c00e582f9a7999b0d8736e0190&smart=true&width=7500&height=5649",
-   "date": "2026-12-28T01:07:26+00:00"
+   "image": "https://resizer.glanacion.com/resizer/v2/3P5RJGNANRCY5DES4YB4FJ7QJU.JPG?auth=3e511d1580bc5716610f8e5cafe5f3abdf7212b1716efbb876b4aa80277e33dd&smart=true&width=6000&height=4000",
+   "date": "2026-12-28T08:30:05+00:00"
   },
   {
-   "title": "Prevén fuertes multas: empiezan este lunes los controles con drones en rutas bonaerenses a la costa",
-   "link": "https://www.lanacion.com.ar/sociedad/preven-fuertes-multas-empiezan-este-lunes-los-controles-con-drones-en-rutas-bonaerenses-a-la-costa-nid27122026/",
-   "source": "La Nación",
+   "title": "Dólar hoy y dólar blue hoy: cuál es la cotización del lunes 28 de diciembre minuto a minuto",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-hoy-y-dolar-blue-hoy-cual-es-la-cotizacion-del-lunes-28-de-diciembre-minuto-a-minuto/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/OV4DDIRW5BFFRBUEURPWZRV3EQ.jpg?auth=f0d9fd4e6d6adbe90190254883a02c58ff6b13920610a9135d500eb16a70579e&smart=true&width=1200&height=900",
+   "date": "2026-12-28T08:30:00+00:00"
+  },
+  {
+   "title": "Bonos CER, ganadores del 2026: viento de popa en los mercados para el 2027",
+   "link": "https://www.cronista.com/finanzas-mercados/bonos-cer-ganadores-del-2026-viento-de-popa-en-los-mercados-para-el-2027/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/SOPOSOXVBREMJMEX425YO4ZO6Q.jpg?auth=51ecfcce24c46a555d0adbaaac3886788a4d7e1ecca4b0539d301c3d73bc3ec5&smart=true&width=1200&height=900",
+   "date": "2026-12-28T08:30:00+00:00"
+  },
+  {
+   "title": "Donald Trump anunció que Estados Unidos lanzó un “ataque de precisión” contra Cuba: \"Fue un éxito\"",
+   "link": "https://tn.com.ar/internacional/2026/12/28/tension-entre-estados-unidos-y-cuba-en-vivo-las-ultimas-noticias-de-hoy-lunes-28-de-diciembre/",
+   "source": "TN",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/RUGFWHB6NRA6FLF7BPUC63CFR4.jpeg?auth=fa1cac8df8262b5853cc90d9322d2f18845c553aad0b62b6f9a58e1d03a1edea&smart=true&width=1280&height=853",
-   "date": "2026-12-28T01:04:11+00:00"
+   "image": "https://tn.com.ar/resizer/v2/N7ICHBJ5A5GRXNNQA73NZ3ZJ7A.png?auth=935a2c1a910f36cfd664add21324720a2f5a744e3d25c0b235ed8c566be3acad",
+   "date": "2026-12-28T08:25:09+00:00"
   },
   {
-   "title": "Fuertes críticas a Milei por su respaldo a Estados Unidos ante una posible intervención militar en Cuba: “Repugnante mensaje”",
-   "link": "https://www.lanacion.com.ar/politica/fuertes-criticas-a-milei-por-su-respaldo-a-estados-unidos-ante-una-posible-intervencion-militar-en-nid27122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/FQY7EYGRWVFTPASZH237DZZZWE.jpeg?auth=0cb41777de3e08effa8f7bfc5438dd0675f8f4f53c92a95b5551b5141f88a9c7&smart=true&width=1600&height=1059",
-   "date": "2026-12-28T01:03:08+00:00"
-  },
-  {
-   "title": "Convocan a una movilización frente a la Embajada de Estados Unidos en rechazo a una eventual intervención en Cuba",
-   "link": "https://www.perfil.com/internacional/convocan-a-una-movilizacion-frente-a-la-embajada-de-estados-unidos-en-rechazo-a-una-eventual-intervencion-en-cuba-aiMc19c07jKC",
+   "title": "Estados Unidos atacó Cuba: Donald Trump confirmó la destrucción de bases militares",
+   "link": "https://www.perfil.com/politica/estados-unidos-ataco-cuba-donald-trump-confirmo-la-destruccion-de-bases-militares-aCPtL3A5J7He",
    "source": "Perfil",
    "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/2ee2c83c6308-fotogaleria-personas-caminan-por-el-barrio-de-little-havana-en-miami-florida-la.webp",
-   "date": "2026-12-28T01:02:57+00:00"
+   "image": "https://media.perfil.com/prod/images/gm_preview/b0ce46b39509-0.webp",
+   "date": "2026-12-28T08:24:54+00:00"
   },
   {
-   "title": "Racing campeón 2001: el fin del maleficio con el paso a paso de Mostaza Merlo",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17681182/racing-campeon-2001-torneo-apertura-mostaza-merlo",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764784_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T01:02:39+00:00"
+   "title": "La memoria social de los delfines mulares: cómo conservan recuerdos durante más de 20 años",
+   "link": "https://muyinteresante.okdiario.com/naturaleza/memoria-largo-plazo-delfines-mulares-cognicion.html",
+   "source": "Muy Interesante",
+   "cat": "ciencia",
+   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a26122604-memoria-largo-plazo-delfines-mulares-cognicion-portada-og.jpg",
+   "date": "2026-12-28T08:15:00+00:00"
   },
   {
-   "title": "Diego Santilli dijo que el modelo de Kicillof “es más parecido a Cuba”: “Si esa es la oferta electoral, vamos a ganar”",
-   "link": "https://www.lanacion.com.ar/politica/diego-santilli-dijo-que-el-modelo-de-kicillof-es-mas-parecido-a-cuba-y-advirtio-que-la-provincia-nid27122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/237XDUUOXFCM3NHD77CK3BMMTI.png?auth=7e3fd6440ad90668cd66ee9e45805cb0c7c6a8db28473968875d9cefe95596c4&smart=true&width=971&height=547",
-   "date": "2026-12-28T01:01:40+00:00"
-  },
-  {
-   "title": "Pasado, deseo y temor en un mismo instante: el momento que Gabriel Rolón considera irrepetible",
-   "link": "https://www.lanacion.com.ar/sociedad/pasado-deseo-y-temor-en-un-mismo-instante-el-momento-que-gabriel-rolon-considera-irrepetible-nid27122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/M3YZJBNNZ5GQ7MN3LWTNIYUAIU.jpg?auth=b8c8c3ca8f5b2dd856292f11d5900a6f86901c4852b5788437f138b2697e1829&smart=true&width=800&height=600",
-   "date": "2026-12-28T01:00:00+00:00"
-  },
-  {
-   "title": "Así sintió Victor Glover el despegue de Artemis II: “Es como si te lanzaras de espaldas desde un rascacielos”",
-   "link": "https://www.lanacion.com.ar/el-mundo/asi-sintio-victor-glover-el-despegue-de-artemis-ii-es-como-si-te-lanzaras-de-espaldas-desde-un-nid27122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/T6ZBBWDQTNB6LDUL4HG4CRZIZM.jpg?auth=0afe076174bcd87ca58d4bfdc2aa0a23d991fa63f9edd6efd5e2fc7a7e1d4a30&smart=true&width=800&height=600",
-   "date": "2026-12-28T01:00:00+00:00"
-  },
-  {
-   "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este domingo 27 de diciembre",
-   "link": "https://tn.com.ar/economia/2026/12/27/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-domingo-27-de-diciembre/",
+   "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este lunes 28 de diciembre",
+   "link": "https://tn.com.ar/economia/2026/12/28/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-lunes-28-de-diciembre/",
    "source": "TN",
    "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/QNFTEZJ2NFB77CWOCHGSYRXXBI.jpg?auth=0e065ed7ac9cc54f223e03048806b6b54d7a46fda9c1f5030609c5a109f09658",
-   "date": "2026-12-28T00:58:34+00:00"
+   "image": "https://tn.com.ar/resizer/v2/JJCXTPIWFFA6TGA7OC5L3ZTWWM.jpg?auth=4783fd41b1f8b8ae3d7255c779a8ea464ffd927d2ae9d27e56589dce8493c2d9",
+   "date": "2026-12-28T08:12:33+00:00"
   },
   {
-   "title": "Cómo están las negociaciones de Boca por Francisco Alvarez para 2027",
-   "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17626110/boca-busca-un-marcador-central-que-tambien-quiere-river-para-2027",
-   "source": "ESPN",
-   "cat": "deportes",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760299_1296x729_16%2D9.jpg",
-   "date": "2026-12-28T00:53:16+00:00"
-  },
-  {
-   "title": "Santilli anticipó que El Niño tendrá fuerte impacto hasta febrero y explicó cómo trabajan los equipos de emergencia en el Litoral",
-   "link": "https://tn.com.ar/politica/2026/12/27/santilli-anticipo-que-el-nino-tendra-fuerte-impacto-hasta-febrero-y-explico-como-trabajan-los-equipos-de-emergencia-en-el-litoral/",
+   "title": "Se conoce el veredicto contra “La Toretto” por atropellar y matar a un motociclista en La Plata",
+   "link": "https://tn.com.ar/policiales/2026/12/28/se-conoce-el-veredicto-contra-la-toretto-por-atropellar-y-matar-a-un-motociclista-en-la-plata/",
    "source": "TN",
    "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/2GKGDBDEHFGZJIUOBDF2GB23EM.jpeg?auth=edbfc9afa87a382685423dd75aede81101b91b9f7b67785e737e556cf3233f70",
-   "date": "2026-12-28T00:52:47+00:00"
+   "image": "https://tn.com.ar/resizer/v2/HJSU2RTN6BHBVPV2PONSVUULSM.jpg?auth=89e439359cf4020dfc0a4238b37b56a5a8c9817c96c29cddeab92f10602ff9c7",
+   "date": "2026-12-28T08:10:00+00:00"
   },
   {
-   "title": "La nena alcanzada por una bala perdida en La Matanza evoluciona favorablemente y ya no necesita respirador",
-   "link": "https://tn.com.ar/policiales/2026/12/27/la-nena-alcanzada-por-una-bala-perdida-en-la-matanza-evoluciona-favorablemente-y-ya-no-necesita-respirador/",
+   "title": "Trump publicó imágenes tras el ataque a Cuba: \"Este arsenal podría haberse utilizado contra Estados Unidos\"",
+   "link": "https://tn.com.ar/internacional/2026/12/28/trump-publico-imagenes-tras-el-ataque-a-cuba-este-arsenal-podria-haberse-utilizado-contra-estados-unidos/",
    "source": "TN",
    "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/GTRJJXHMIBAD7OF6ABR6CS42FA.jpg?auth=f3bc277e78f7f057b9d30cda83f6de7a6fc3f182f0fa7e726cc551b10e9b4963",
-   "date": "2026-12-28T00:48:42+00:00"
+   "image": "https://tn.com.ar/resizer/v2/ETPM7KCHQBAYJG73TAF6OBMJDE.jpg?auth=9cb64ebf6e4216a2915235357dcd2e3248a94175569bf58501ea16a90cd8fb8c",
+   "date": "2026-12-28T08:08:05+00:00"
   },
   {
-   "title": "Marta Fort habló sobre la interna familiar que protagoniza con Rocío Marengo",
-   "link": "https://www.perfil.com/entretenimiento/marta-fort-hablo-sobre-la-interna-familiar-que-protagoniza-con-rocio-marengo-aWd8O6b2pfwV",
+   "title": "Milei toma juramento y asciende a la cúpula de las fuerzas federales en medio del operativo por las inundaciones",
+   "link": "https://www.perfil.com/politica/milei-toma-juramento-y-asciende-a-la-cupula-de-las-fuerzas-federales-en-medio-del-operativo-por-las-inundaciones-aabf38C9fr7l",
    "source": "Perfil",
    "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/e3e4da45ac72-texto-del-parrafo-2026-12-27t210958558.webp",
-   "date": "2026-12-28T00:47:28+00:00"
+   "image": "https://media.perfil.com/prod/images/gm_preview/42ce60d65bf0-mixcollage-13-dec-2026-01-17-pm-737.webp",
+   "date": "2026-12-28T08:04:27+00:00"
   },
   {
-   "title": "El presidente de Cuba se mostró dispuesto a negociar con Trump, pero advirtió: “Defenderemos nuestra soberanía si nos agreden”",
-   "link": "https://tn.com.ar/internacional/2026/12/27/tension-entre-estados-unidos-y-cuba-en-vivo-las-ultimas-noticias-sobre-una-inminente-intervencion-militar/",
+   "title": "Estados Unidos atacó Cuba, EN VIVO: qué se sabe y todas las reacciones, minuto a minuto",
+   "link": "https://www.clarin.com/mundo/estados-unidos-ataco-cuba-vivo-sabe-todas-reacciones-minuto-minuto_0_jnrUhnqVkC.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/25/HlvldQtlF_1200x630__1.jpg",
+   "date": "2026-12-28T08:03:51+00:00"
+  },
+  {
+   "title": "De artrosis a hernias y rectificación: cómo aliviar los problemas de columna más comunes, según un experto",
+   "link": "https://www.clarin.com/buena-vida/artrosis-hernias-rectificacion-aliviar-problemas-columna-comunes-experto_0_rviFxc8rZl.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/23/V-J44jCiN_1200x630__1.jpg",
+   "date": "2026-12-28T08:01:02+00:00"
+  },
+  {
+   "title": "Así se vivió el ataque de EE.UU. desde la capital de Cuba: “Los vecinos reportan detonaciones”",
+   "link": "https://tn.com.ar/internacional/2026/12/28/asi-se-vivio-el-ataque-de-eeuu-desde-la-capital-de-cuba-los-vecinos-reportan-detonaciones/",
    "source": "TN",
    "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/MCX4YX4REZBMRODBCMTK6PCW2E.jpg?auth=d327115c2744159eada16a90c8e473e67610385e8b544908d77439e1ae43aa36",
-   "date": "2026-12-28T00:45:51+00:00"
+   "image": "https://tn.com.ar/resizer/v2/M2UTA7K2UFD37ITCRDYRZDGULI.jpg?auth=9a69d665b7fc17f23287d13b20ec99ae558db17bc3e8b3d0659171e49d1f3876",
+   "date": "2026-12-28T08:00:27+00:00"
+  },
+  {
+   "title": "Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea más haber sido feliz que ser feliz”",
+   "link": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-examina-el-peso-del-pasado-en-la-busqueda-de-la-felicidad-a-veces-uno-desea-mas-haber-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/RWSKZQGI3VHWZH5ZJWI3XP4ZD4.jpg?auth=1171a73c101f7d38fd73e43f9428b2b6c7e949f84a862dddbbcd931d73661407&smart=true&width=2000&height=1333",
+   "date": "2026-12-28T08:00:00+00:00"
+  },
+  {
+   "title": "A dos meses del hallazgo del cuerpo de Nancy Godoy, qué se sabe del caso de la docente rural asesinada en Corrientes",
+   "link": "https://tn.com.ar/policiales/2026/12/28/a-dos-meses-del-hallazgo-del-cuerpo-de-nancy-godoy-que-se-sabe-del-caso-de-la-docente-rural-asesinada-en-corrientes/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/PIQJ4FON6ZG65CNSCZJQQALKKU.PNG?auth=1ca79f67e70645acdee6345ae2f5926c9da4af8ef5eab15ea600afcdb60ffcf5",
+   "date": "2026-12-28T08:00:00+00:00"
+  },
+  {
+   "title": "El comunicado completo con el que Donald Trump anunció el ataque militar de Estados Unidos contra Cuba: \"Nuestra operación ha sido un éxito absoluto\"",
+   "link": "https://www.clarin.com/mundo/comunicado-completo-donald-trump-anuncio-ataque-militar-estados-unidos-cuba-operacion-exito-absoluto_0_ldcOMQW3Or.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/28/wufnGqi3z_1200x630__1.jpg",
+   "date": "2026-12-28T07:53:35+00:00"
+  },
+  {
+   "title": "El mensaje completo de Donald Trump para anunciar el ataque militar de EE.UU. a Cuba: “¡Estamos listos para la acción!”",
+   "link": "https://tn.com.ar/internacional/2026/12/28/el-mensaje-completo-de-donald-trump-para-anunciar-el-ataque-militar-de-eeuu-a-cuba-estamos-listos-para-la-accion/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/FK2O53X3JNAIPESBDGPYTUROAU.jpeg?auth=3d40efded35c621f2c79dcb2a993319ef47c754d1d32b04ef2c59f8ea49d33f0",
+   "date": "2026-12-28T07:43:08+00:00"
+  },
+  {
+   "title": "Dejó Nueva York para mudarse a una minicasa y descubrió que podía vivir con menos dinero",
+   "link": "https://www.clarin.com/estados-unidos/dejo-nueva-york-mudarse-minicasa-descubrio-podia-vivir-dinero_0_8HNjnalocK.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/21/G1Xw3LPXr_1200x630__1.jpg",
+   "date": "2026-12-28T07:39:01+00:00"
+  },
+  {
+   "title": "Viento, lluvia y nieve: el fenómeno que atraviesa Nueva York después de la tormenta de Navidad en EE.UU.",
+   "link": "https://www.lanacion.com.ar/estados-unidos/nueva-york/viento-lluvia-y-nieve-el-fenomeno-que-pasara-frente-a-nueva-york-despues-de-la-tormenta-de-navidad-nid27122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/MVGCDGEWWRGJDHAFCYABUJ477A.JPG?auth=386e8a5437381e85bb45d21d4cef362eae3a5f80f99e16b44f84140ed38eff9c&smart=true&width=3000&height=2000",
+   "date": "2026-12-28T07:35:00+00:00"
+  },
+  {
+   "title": "Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía comunista constituye una obligación moral”, dijo el Presidente",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/C33TQDKTVZD4JHGTPBEA4L4LYE.JPG?auth=c58378b8742b1cc89eceb32ef0b87414a41a73a38a4908ab7da0bd665df5403e&smart=true&width=2000&height=1333",
+   "date": "2026-12-28T07:30:00+00:00"
+  },
+  {
+   "title": "Estados Unidos atacó Cuba: Donald Trump anunció la destrucción de instalaciones militares en La Habana",
+   "link": "https://www.clarin.com/mundo/estados-unidos-ataco-cuba-donald-trump-anuncio-destruccion-instalaciones-militares-habana_0_P5htadGHcN.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/28/lxaVlvgCL_1200x630__1.jpg",
+   "date": "2026-12-28T07:26:35+00:00"
+  },
+  {
+   "title": "USCIS amplía las opciones para presentar el formulario I-765: quiénes pueden solicitar el permiso de trabajo por internet",
+   "link": "https://www.clarin.com/estados-unidos/uscis-amplia-opciones-presentar-formulario-i-765-pueden-solicitar-permiso-trabajo-internet_0_tGKKhWd1Kz.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2025/08/05/8DaoUSQef_1200x630__1.jpg",
+   "date": "2026-12-28T07:23:01+00:00"
+  },
+  {
+   "title": "El formulario del Uscis que se renueva el 4 de enero y que podría causar retrasos en la green card en 2027",
+   "link": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/el-formulario-del-uscis-que-se-renueva-el-4-de-enero-y-que-podria-causar-retrasos-en-la-green-card-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/BJUBKP6KFVCFTHNKN4A6QLOEF4.jpg?auth=d153dab72c7e034693ff6c20c5ea369348c4569ebb392512c071d046b0a890c3&smart=true&width=2000&height=1333",
+   "date": "2026-12-28T07:23:00+00:00"
+  },
+  {
+   "title": "Susanna Griso, 57 años, periodista, y su rutina matutina: \"Me levanto a las 5 de la mañana y hago ejercicios, luego por las tardes tengo un día pilates y otro ejercicio de fuerza\"",
+   "link": "https://www.clarin.com/internacional/susanna-griso-57-anos-periodista-rutina-matutina-levanto-5-manana-hago-ejercicios-luego-tardes-dia-pilates-ejercicio-fuerza_0_YbNkNeBota.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/25/T--Q4nk1r_1200x630__1.jpg",
+   "date": "2026-12-28T07:21:01+00:00"
+  },
+  {
+   "title": "Buenos Aires: vendió una propiedad, guardó US$300.000 en una caja de seguridad y una empleada del banco se los robó",
+   "link": "https://tn.com.ar/policiales/2026/12/28/buenos-aires-vendio-una-propiedad-guardo-us300000-en-una-caja-de-seguridad-y-una-empleada-del-banco-se-los-robo/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/RWJQHTMT4NCS7FQARIB5DCG6N4.jpg?auth=d315b9b6cf30d12478ad8cf7b52db4534ce46f56b7e870c6533eff501d4ace74",
+   "date": "2026-12-28T07:09:06+00:00"
+  },
+  {
+   "title": "Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta del Este",
+   "link": "https://www.lanacion.com.ar/propiedades/venden-80-departamentos-en-menos-de-tres-semanas-en-una-de-las-zonas-que-mas-crece-de-punta-del-este-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/RCVBSYAEOBCYHEQWRFXCVAZ2ME.jpeg?auth=3d15eadb39fa4e1ead5cc27c15b93190b110b141059dd309c4063f83aeb1dd59&smart=true&width=6500&height=3657",
+   "date": "2026-12-28T07:04:00+00:00"
+  },
+  {
+   "title": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\"",
+   "link": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/26/IygKmsK7U_1200x630__1.jpg",
+   "date": "2026-12-28T07:01:01+00:00"
+  },
+  {
+   "title": "Christina Haack: “Que 2026 sea mi última lección sobre oportunistas engañosos”; el mensaje que compartió",
+   "link": "https://www.clarin.com/estados-unidos/christina-haack-2026-ultima-leccion-oportunistas-enganosos-mensaje-compartio_0_sE47vTZ2bG.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/21/Fl_dw22w9_1200x630__1.jpg",
+   "date": "2026-12-28T07:01:01+00:00"
+  },
+  {
+   "title": "Dólar blue hoy: a cuánto cotiza este lunes 28 de diciembre",
+   "link": "https://www.clarin.com/economia/dolar-blue-hoy-cotiza-lunes-28-diciembre_0_WMJeSEXSI4.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2019/03/13/yLIXeXpGJ_1200x630__1.jpg",
+   "date": "2026-12-28T07:00:06+00:00"
+  },
+  {
+   "title": "Dormir más durante la siesta y arrastrar la falta de sueño: por qué el descanso diurno no alcanza para compensarla, según un neurólogo",
+   "link": "https://www.lanacion.com.ar/sociedad/dormir-mas-durante-la-siesta-y-arrastrar-la-falta-de-sueno-por-que-el-descanso-diurno-no-alcanza-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/POQZ3G77VZE4TNUVQIQDTKLLWM.jpg?auth=eb766d3337d9f026690ac9bd319feb9d51d67a30eb884d601628ff77addabc0b&smart=true&width=2000&height=1333",
+   "date": "2026-12-28T07:00:00+00:00"
+  },
+  {
+   "title": "Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplicar en 2027",
+   "link": "https://www.lanacion.com.ar/estados-unidos/california/las-leyes-para-frenar-al-ice-y-favorecer-a-los-inmigrantes-que-impulsa-california-para-aplicar-en-nid27122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/OVKXJEX6MZBMFNBLRXPKKJQYP4.jpg?auth=9141b29dc66dd803bde9ce51c642eb655408553a8c3485acb229415f843aab76&smart=true&width=4320&height=2880",
+   "date": "2026-12-28T06:37:00+00:00"
+  },
+  {
+   "title": "El Gobierno reglamentó suplementos salariales de hasta el 36% para el personal especializado de las Fuerzas Armadas",
+   "link": "https://tn.com.ar/politica/2026/12/28/el-gobierno-reglamento-suplementos-salariales-de-hasta-el-36-para-el-personal-especializado-de-las-fuerzas-armadas/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/G22NKOJ2L5ADXIBGEZTQYFS2HA.jpg?auth=39c7e0619762e810d06cb8e0886bb2342ff3e7fca7ac33541f72e50c72334f11",
+   "date": "2026-12-28T06:33:58+00:00"
+  },
+  {
+   "title": "Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó detenida",
+   "link": "https://www.lanacion.com.ar/sociedad/salta-una-mujer-desconecto-el-respirador-de-su-padre-internado-en-estado-critico-y-quedo-detenida-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/YKKE5JBGUZBSZK3D453GMQ2AIU.png?auth=79d6538a2be4086e37dda7f78d9d83b23202d7f534a1bb67df37a94bfe0b0f42&smart=true&width=775&height=510",
+   "date": "2026-12-28T06:33:12+00:00"
+  },
+  {
+   "title": "Una serie de explosiones provocaron incendios y destrozos en el sur de Beirut: Israel niega haber atacado la zona",
+   "link": "https://www.lanacion.com.ar/el-mundo/una-serie-de-explosiones-provocaron-incendios-y-destrozos-en-el-sur-de-beirut-israel-niega-haber-nid28122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/SQ5WG7COGRF47NM76H4DUK4JTI.png?auth=2fd06fd36deee353d7cb9349ab0df0093b58510648e92b949cb5b1c9fa396001&smart=true&width=856&height=547",
+   "date": "2026-12-28T06:14:29+00:00"
+  },
+  {
+   "title": "Se aproximan lluvias este lunes 28 de diciembre: las precipitaciones, las nieblas persistentes y las rachas de más de 70 km/h afectarán al norte de España y Baleares",
+   "link": "https://www.cronista.com/espana/actualidad-es/se-aproximan-lluvias-este-lunes-28-de-diciembre-las-precipitaciones-las-nieblas-persistentes-y-las-rachas-de-mas-de-70-kmh-afectaran-al-norte-de-espana-y-baleares/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/WLDIE6Y6KFGCROHL7NQAPJSAMU.jpg?auth=511bbff22c671b8df8ebed61aeb49447f563369cec9b7882ea0a647506872ca0&smart=true&width=1200&height=900",
+   "date": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "title": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
+   "link": "https://www.bbc.com/mundo/articles/c6vggd2gydndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg",
+   "date": "2026-12-28T04:56:02+00:00"
+  },
+  {
+   "title": "Diego Santilli habló de su posible candidatura bonaerense y descartó roces con Patricia Bullrich: “Hablamos todo el día”",
+   "link": "https://www.perfil.com/politica/diego-santilli-hablo-de-su-posible-candidatura-bonaerense-y-descarto-roces-con-patricia-bullrich-hablamos-todo-el-dia-ac1gP9E0Ka2h",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/b938288af904-proyecto-nuevo-2026-12-22t145159329.webp",
+   "date": "2026-12-28T04:52:11+00:00"
+  },
+  {
+   "title": "Recalde propuso que el subte sea gratis en la Ciudad y Jorge Macri lo cruzó: “Ya no venden espejitos de colores a nadie”",
+   "link": "https://www.perfil.com/politica/recalde-propuso-que-el-subte-sea-gratis-en-la-ciudad-y-jorge-macri-lo-cruzo-ya-no-venden-espejitos-de-colores-a-nadie-aPNMK7p7K4Wp",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/b7b85a97c8cc-mariano-recalde-y-jorge-macri-20220315-1326915.jpg",
+   "date": "2026-12-28T04:01:10+00:00"
+  },
+  {
+   "title": "How to chill drinks fast without a refrigerator: the water, ice and salt trick that can save Christmas",
+   "link": "https://www.cronista.com/en/lifestyle/how-to-chill-drinks-fast-without-a-refrigerator-the-water-ice-and-salt-trick-that-can-save-christmas/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/6OCDHV3LUFBSRIISRLJWLHZMSQ.png?auth=8cdf0f89966c48be106355b1005711fe494d49abdf311bdc6e465b011204e585&smart=true&width=1200&height=900",
+   "date": "2026-12-28T03:19:00+00:00"
+  },
+  {
+   "title": "Dólar blue hoy: a cuánto cotiza este lunes 28 de diciembre con el MEP y el CCL",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-lunes-28-de-diciembre-con-el-mep-y-el-ccl/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/O65XUTAVLBCXLONR6V4FTED6OQ.jpg?auth=f09e68666af05fb2ef36e19715ca1cb2745ef4bee7af91316830ef6150fe470f&smart=true&width=1200&height=900",
+   "date": "2026-12-28T03:01:00+00:00"
+  },
+  {
+   "title": "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este lunes 28 de diciembre",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-lunes-28-de-diciembre/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/5PE4PKDWSRBILEWPZTWNNTBSQ4.jpg?auth=ff1534e8b40b1d2aeb6ce5e0cc7beecdac9fe53323fb20ed024782d880b2e998&smart=true&width=1200&height=900",
+   "date": "2026-12-28T03:01:00+00:00"
+  },
+  {
+   "title": "Las conexiones de los cordobeses detenidos por intentar robar el auto de Rosatti con un condenado por un hecho similar",
+   "link": "https://www.perfil.com/cordoba/las-conexiones-de-los-cordobeses-detenidos-por-intentar-robar-el-auto-de-rosatti-con-un-condenado-por-un-hecho-similar-a6nNh9I44Qwn",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/36bec85d3f44-horacio-rosatti-camara-federal-de-rosario-2324486.webp",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Misiones y Chaco, las dos provincias argentinas que quedaron en el centro de la ruta narco del “rey de las mulas”",
+   "link": "https://www.perfil.com/nea/misiones-y-chaco-las-dos-provincias-argentinas-que-quedaron-en-el-centro-de-la-ruta-narco-del-rey-de-las-mulas-aKfTu6I2jPVc",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/24289d1b40c0-cp0042-cedoc.webp",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "El juicio por el crimen de Susana Montoya ya tiene fecha: su hijo enfrentará un jurado popular desde febrero",
+   "link": "https://www.perfil.com/cordoba/el-juicio-por-el-crimen-de-susana-montoya-ya-tiene-fecha-su-hijo-enfrentara-un-jurado-popular-desde-febrero-aY32U7T9AutJ",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/bb5c8a363221-fernando-albareda-2031275.jpg",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Pulseada por SanCor: rechazan pedido para recusar al juez y sigue la millonaria venta de activos de la láctea",
+   "link": "https://www.perfil.com/cordoba/pulseada-por-sancor-rechazan-pedido-para-recusar-al-juez-y-sigue-la-millonaria-venta-de-activos-de-la-lactea-an6C98M6L64V",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/f715d9eff6fe-sancor-2261804.webp",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Quién es el cordobés surgido en Villa Azalais que está a un paso de jugar en un club español de Leonel Messi",
+   "link": "https://www.perfil.com/cordoba/quien-es-el-cordobes-surgido-en-villa-azalais-que-esta-a-un-paso-de-jugar-en-un-club-espanol-de-leonel-messi-aQNeD5g4Rwyy",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/6ee48433746e-martin-pino-va.webp",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Charlas de quincho: regalos navideños en Olivos, guitarreada libertaria y vacaciones del Gabinete",
+   "link": "https://www.ambito.com/politica/charlas-quincho-regalos-navidenos-olivos-guitarreada-libertaria-y-vacaciones-del-gabinete-n6359829",
+   "source": "Ámbito",
+   "cat": "argentina",
+   "image": "https://media.ambito.com/p/debd6f1c5343b954ee808e7ada4acbba/adjuntos/239/imagenes/043/857/0043857847/charlas-quincho-2812.jpg",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Con ayuda de China, Wall Street desactiva las alarmas y celebra las fiestas por anticipado",
+   "link": "https://www.ambito.com/economia/con-ayuda-beijing-wall-street-desactiva-las-alarmas-y-celebra-las-fiestas-anticipado-n6360054",
+   "source": "Ámbito",
+   "cat": "argentina",
+   "image": "https://media.ambito.com/p/8c1ab4450dd457391f48b94bf9871214/adjuntos/239/imagenes/041/318/0041318366/mercados-wall-street-acciones-bolsas-inversiones-finanzas.jpg",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Con ayuda de China, Wall Street desactiva las alarmas y celebra las fiestas por anticipado",
+   "link": "https://www.ambito.com/economia/con-ayuda-beijing-wall-street-desactiva-las-alarmas-y-celebra-las-fiestas-anticipado-n6360054",
+   "source": "Ámbito Economía",
+   "cat": "economia",
+   "image": "https://media.ambito.com/p/8c1ab4450dd457391f48b94bf9871214/adjuntos/239/imagenes/041/318/0041318366/mercados-wall-street-acciones-bolsas-inversiones-finanzas.jpg",
+   "date": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "Gastón Edul oficializó su romance con Oriana Barquet: “Después de seis años, estoy oficialmente de novio”",
+   "link": "https://www.perfil.com/entretenimiento/gaston-edul-oficializo-su-romance-con-oriana-barquet-despues-de-seis-anos-estoy-oficialmente-de-novio-aXAoM7y3YEwl",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/664a258c0a27-oriana.webp",
+   "date": "2026-12-28T02:50:20+00:00"
+  },
+  {
+   "title": "What it means to cross your silverware on the plate and when to do it",
+   "link": "https://www.cronista.com/en/lifestyle/what-it-means-to-cross-your-silverware-on-the-plate-and-when-to-do-it/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/CCGH2R5FIJEGVGZNN75GD7YK5Q.jpg?auth=0963495681c64b0943fd6ffc4e7c0a3ce28cf9425dcb2df1ed36a03e36aa863a&smart=true&width=1200&height=900",
+   "date": "2026-12-28T01:55:24+00:00"
+  },
+  {
+   "title": "Video: el saludo y el homenaje del Flaco López a Martín Palermo y la reacción del Titán",
+   "link": "https://www.ole.com.ar/boca-juniors/video-saludo-homenaje-jose-manuel-lopez-martin-palermo-muchas-gracias-respuesta-san-lorenzo-corrientes_0_62IIteMEoP.html",
+   "source": "Olé",
+   "cat": "deportes",
+   "image": "https://www.ole.com.ar/images/2026/12/28/JO0V7TQvo_1200x630__1.jpg",
+   "date": "2026-12-28T01:51:45+00:00"
+  },
+  {
+   "title": "Green or brown lentils: what's the difference and which should you buy?",
+   "link": "https://www.cronista.com/en/lifestyle/green-or-brown-lentils-whats-the-difference-and-which-should-you-buy/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/JS6FGFK7URF5RMFJCEI4JEL3JM.png?auth=9496cdc0a5681c5fa57597ecc6fbee6e2ebd98cf11181594d9229e4d81a3c15e&smart=true&width=1200&height=900",
+   "date": "2026-12-28T01:38:22+00:00"
+  },
+  {
+   "title": "La estrategia de campaña de Javier Milei: más protagonismo de Karina y la batalla cultural",
+   "link": "https://www.ambito.com/politica/la-estrategia-campana-javier-milei-mas-protagonismo-karina-y-la-batalla-cultural-n6360086",
+   "source": "Ámbito",
+   "cat": "argentina",
+   "image": "https://media.ambito.com/p/45c0daf7d9bbb962b1c84713a44ebf04/adjuntos/239/imagenes/043/570/0043570894/1200x675/smart/javier-milei-y-karinajpg.png",
+   "date": "2026-12-28T01:37:40+00:00"
+  },
+  {
+   "title": "White or brown eggs: what’s the difference and what you should know before buying",
+   "link": "https://www.cronista.com/en/lifestyle/white-or-brown-eggs-whats-the-difference-and-what-you-should-know-before-buying/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/Z6NUKNIWNRDBXIUH5CZGLXVRCE.jpg?auth=1ac12e96cc865f8d37212e661ca3369799d55aa4283bda92eaf87152fb8b0ae6&smart=true&width=1200&height=900",
+   "date": "2026-12-28T01:35:33+00:00"
   },
   {
    "title": "Coudet, un contraste que impacta",
@@ -186,44 +458,12 @@
    "date": "2026-12-28T00:44:34+00:00"
   },
   {
-   "title": "Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento",
-   "link": "https://www.lanacion.com.ar/salud/movilidad-de-cadera-que-es-el-groundwork-y-como-ayuda-a-recuperar-el-movimiento-nid25122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/CUIRAFTVRVAFFKANVLMIHY56ZE.jpg?auth=f54013d74419a0241251bc27565c26d009e84d41347cd0bedfa291d1eeb341dd&smart=true&width=8192&height=5464",
-   "date": "2026-12-28T00:42:53+00:00"
-  },
-  {
    "title": "A los 81 años murió el economista y dirigente peronista Miguel Saiegh",
    "link": "https://www.clarin.com/economia/81-anos-murio-economista-dirigente-peronista-miguel-saiegh_0_Z1jJQNzyIb.html",
-   "source": "Clarín",
-   "cat": "argentina",
+   "source": "Clarín Economía",
+   "cat": "economia",
    "image": "https://www.clarin.com/img/2026/12/28/Dun9eUNbA_1200x630__1.jpg",
    "date": "2026-12-28T00:42:45+00:00"
-  },
-  {
-   "title": "Verano 2027: una escala ideal en la ruta 3 para los que recorren la Patagonia costera",
-   "link": "https://www.lanacion.com.ar/salud/verano-2027-una-escala-ideal-en-la-ruta-3-para-los-que-recorren-la-patagonia-costera-nid26122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/NLGLXQXEBFAOJHX2Z5RENYFYHU.JPG?auth=123f6892b7820e7232e2bfca50319ebdc16fd96dec75394686c1b1ca68cafccb&smart=true&width=2000&height=1123",
-   "date": "2026-12-28T00:40:41+00:00"
-  },
-  {
-   "title": "Policías de la Ciudad que estaban de civil dispararon contra un auto en el que iban tres jóvenes",
-   "link": "https://www.lanacion.com.ar/seguridad/policias-de-la-ciudad-que-estaban-de-civil-dispararon-contra-un-auto-en-el-que-iban-tres-jovenes-nid27122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/FJAA47YM4BBCHPUHU3FVHQNEKM.jpeg?auth=e7f7dfb399cda35830d977af455943f2b98ea1a4bb458345e1dcaabfc119b54d&smart=true&width=1360&height=910",
-   "date": "2026-12-28T00:36:30+00:00"
-  },
-  {
-   "title": "Un jardinero explica: “Regar las plantas todos los días puede ser el motivo por el que sus hojas se ponen amarillas”",
-   "link": "https://tn.com.ar/sociedad/jardineria/2026/12/27/un-jardinero-explica-regar-las-plantas-todos-los-dias-puede-ser-el-motivo-por-el-que-sus-hojas-se-ponen-amarillas/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/YMVO77BAG5C2LOXKFQ3FQTNHN4.jpg?auth=8ca5f0a064ef519d41dd68e2ec7a8be56b886eef8c8d95f1686114dac5e01757",
-   "date": "2026-12-28T00:35:43+00:00"
   },
   {
    "title": "Escándalo, bengalas e incendio: se suspendió la final de básquet femenino en Turquía por graves incidentes",
@@ -234,132 +474,12 @@
    "date": "2026-12-28T00:33:18+00:00"
   },
   {
-   "title": "¿Qué alimentos no puedes llevar en la maleta al viajar a Estados Unidos? Las restricciones de CBP y las multas de hasta 10.000 dólares",
-   "link": "https://www.clarin.com/estados-unidos/alimentos-puedes-llevar-maleta-viajar-estados-unidos-restricciones-cbp-multas-10000-dolares_0_awlK24zkRS.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/08/05/auGU9qloY_1200x630__1.jpg",
-   "date": "2026-12-28T00:28:57+00:00"
-  },
-  {
-   "title": "Entramos a la casa de adobe de Momo, el hijo de Julián Weich, que puso en alquiler: ladrillos traslúcidos, cocina a leña y paneles solares",
-   "link": "https://www.perfil.com/entretenimiento/entramos-a-la-casa-de-adobe-de-momo-el-hijo-de-julian-weich-que-puso-en-alquiler-ladrillos-traslucidos-cocina-a-lena-y-paneles-solares-arwvf7K5AgcV",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/3527f75d99e5-momo-weich-junto-a-su-novia-aylu-2381021.webp",
-   "date": "2026-12-28T00:23:44+00:00"
-  },
-  {
-   "title": "How to clean a mattress at home without getting it wet: the baking soda and vacuum method",
-   "link": "https://www.cronista.com/en/lifestyle/how-to-clean-a-mattress-at-home-without-getting-it-wet-the-baking-soda-and-vacuum-method/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/BYHP4BJOT5HZPBIPJTCVJ4MD6I.png?auth=82ada27e489a4de35a1707110c6ee9f792a6fd5c4f08760e7ce78302d44d354e&smart=true&width=1200&height=900",
-   "date": "2026-12-28T00:23:00+00:00"
-  },
-  {
-   "title": "Convocado por Trump, Milei analiza viajar a Estados Unidos para la cumbre del Escudo de las Américas",
-   "link": "https://www.lanacion.com.ar/politica/convocado-por-trump-milei-analiza-viajar-a-estados-unidos-para-la-cumbre-del-escudo-de-las-americas-nid27122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/Y4MBS3DROZFRJNF2UIYXX6BRTI.JPG?auth=74f52339462b93f504dc2f0059f6fb2174b1234f891f96fe7bcdd0df7b067dd7&smart=true&width=8256&height=5504",
-   "date": "2026-12-28T00:20:09+00:00"
-  },
-  {
-   "title": "Un senador kirchnerista quiere que el subte sea gratis en la Ciudad y Jorge Macri salió a cruzarlo: \"Ya no venden espejitos de colores a nadie\"",
-   "link": "https://www.clarin.com/politica/senador-kirchnerista-quiere-subte-gratis-ciudad-jorge-macri-salio-cruzarlo-venden-espejitos-colores-nadie_0_pmw1T2f0TI.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/12/27/UhSnh8vTZ_1200x630__1.jpg",
-   "date": "2026-12-28T00:18:28+00:00"
-  },
-  {
-   "title": "Video: así fue la agresión de Florencia Lattanzio a Camilota en el reality “Atrapados” tras un tenso cruce",
-   "link": "https://tn.com.ar/show/television/2026/12/27/video-asi-fue-la-agresion-de-florencia-lattanzio-a-camilota-en-el-reality-atrapados-tras-un-tenso-cruce/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/LWRAXXD45FAPLHX3GSIJ3PBUEE.PNG?auth=9cb3049ab5ae387744b34f2c848f6ba942de9ff918fb0bbe6d5c7b53ff65ee67",
-   "date": "2026-12-28T00:17:55+00:00"
-  },
-  {
-   "title": "La oposición se pronunció sobre la posible intervención de EE.UU. en Cuba",
-   "link": "https://www.perfil.com/internacional/la-oposicion-se-pronuncio-sobre-la-posible-intervencion-de-ee.uu.-en-cuba-aU1915p64Fmx",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/2692b9dd810e-fotogaleria-imagen-de-dos-jovenes-caminando-frente-a-un-muro-pintado-con-el-retr.webp",
-   "date": "2026-12-28T00:17:25+00:00"
-  },
-  {
    "title": "De vuelo sobre Brasil a buceo con tiburones en las Maldivas: las excéntricas vacaciones de Vinicius y Mbappé",
    "link": "https://www.ole.com.ar/futbol-internacional/espana/vuelo-avioneta-nordeste-brasil-buceo-tiburones-maldivas-excentricas-vacaciones-vinicius-mbappe-estrellas-real-madrid-amigospareja-ester-exposito-fotos-videos_0_aE9FLo5J8r.html",
    "source": "Olé",
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2026/12/28/Mh4at1-VL_1200x630__1.jpg",
    "date": "2026-12-28T00:15:05+00:00"
-  },
-  {
-   "title": "Escándalo en Turquía: fanáticos prendieron bengalas en un estadio cerrado y se suspendió la final del torneo de básquet femenino",
-   "link": "https://tn.com.ar/deportes/basquetbol/2026/12/27/escandalo-en-turquia-fanaticos-prendieron-bengalas-en-un-estadio-cerrado-y-se-suspendio-la-final-del-torneo-de-basquet-femenino/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F1-14-f005c2725f5d1798415053131-1798415142.jpg?auth=8f1ff23041a5a1740be22ed3d4d36ba5146f1bbf9966392875ac955faeb2b76e&width=1023",
-   "date": "2026-12-28T00:14:17+00:00"
-  },
-  {
-   "title": "Messi respondió el pedido de una nena correntina y enviará ayuda a los afectados por las inundaciones",
-   "link": "https://www.perfil.com/sociedad/messi-respondio-el-pedido-de-una-nena-correntina-y-enviara-ayuda-a-los-afectados-por-las-inundaciones-afA1x5T1sgw4",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/9c74779384a5-lionel-messi-2342824.webp",
-   "date": "2026-12-28T00:13:16+00:00"
-  },
-  {
-   "title": "Los precios de venta de los departamentos porteños cayeron 18,4% en pesos, pero subieron en dólares",
-   "link": "https://tn.com.ar/economia/2026/12/27/los-precios-de-venta-de-los-departamentos-portenos-cayeron-184-en-pesos-pero-subieron-en-dolares/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/UCB2TOUL3BDN3PBSGWM2O3W4YE.jpg?auth=4ba986bc878273ca1088111c33700924065fc2a876f4076c91de04b3d5c6c581",
-   "date": "2026-12-28T00:12:47+00:00"
-  },
-  {
-   "title": "Qué piden los argentinos para 2027",
-   "link": "https://www.clarin.com/opinion/piden-argentinos-2027_0_iNvuxnsf4q.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/12/28/A3xw0fiY5_1200x630__1.jpg",
-   "date": "2026-12-28T00:11:39+00:00"
-  },
-  {
-   "title": "Milei se suma a la ofensiva de Trump contra Cuba: \"Estamos dispuestos a ayudarlo a recuperarla\"",
-   "link": "https://www.perfil.com/internacional/milei-se-suma-a-la-ofensiva-de-trump-contra-cuba-estamos-dispuestos-a-ayudarlo-a-recuperarla-aHfja0T5nS07",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/d7bc4468692f-proyecto-nuevo-2026-12-15t150647750.webp",
-   "date": "2026-12-28T00:08:55+00:00"
-  },
-  {
-   "title": "Neither baking soda nor bleach: the product that helps remove yellow stains from white T-shirts",
-   "link": "https://www.cronista.com/en/lifestyle/neither-baking-soda-nor-bleach-the-product-that-helps-remove-yellow-stains-from-white-t-shirts/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/E3ML2WRYWNGMVGGPBOSYO26YG4.png?auth=272ec28db9b6febf952d84d51d6b354f14b17f276a731254dae4309137409c09&smart=true&width=1200&height=900",
-   "date": "2026-12-28T00:08:02+00:00"
-  },
-  {
-   "title": "What the hole in a tape measure is for and how to use it correctly",
-   "link": "https://www.cronista.com/en/lifestyle/what-the-hole-in-a-tape-measure-is-for-and-how-to-use-it-correctly/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/GRVUNZCAMBDYRJZ5MJWRTHWN6M.jpg?auth=3b775427d25a7dac01f3c1cf8d1d4091a0472a00a886df3645fabb2e51f4e08a&smart=true&width=1200&height=900",
-   "date": "2026-12-28T00:01:47+00:00"
-  },
-  {
-   "title": "Wrapping cash in aluminum foil: What it’s for, when to do it and why people do it",
-   "link": "https://www.cronista.com/en/today/wrapping-cash-in-aluminum-foil-what-its-for-when-to-do-it-and-why-people-do-it/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/TPUUU5JEANBQ3L6QPVN73B4BFA.png?auth=4b25da420f0bbab9039eecc736824d088b97dff6c970e7245ad5163b82d412d0&smart=true&width=1200&height=900",
-   "date": "2026-12-27T23:59:20+00:00"
   },
   {
    "title": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
@@ -370,20 +490,12 @@
    "date": "2026-12-27T23:57:58+00:00"
   },
   {
-   "title": "En medio de la tensión por Cuba, Javier Milei viajará a EE.UU. para participar de la cumbre del Escudo de las Américas",
+   "title": "Tras el ataque a Cuba, Javier Milei viaja esta noche a EE.UU. para participar de la cumbre del Escudo de las Américas",
    "link": "https://tn.com.ar/politica/2026/12/27/en-medio-de-la-tension-por-cuba-javier-milei-viajara-a-eeuu-para-participar-de-la-cumbre-del-escudo-de-las-americas/",
    "source": "TN",
    "cat": "argentina",
    "image": "https://tn.com.ar/resizer/v2/W6SHANEVA5CP5N4MGRGQFTD4RM.jpg?auth=9b15ff2084e9324429a4b774fd01f4318a2972afa2569fd5d52e812f16522f8f",
    "date": "2026-12-27T23:52:06+00:00"
-  },
-  {
-   "title": "No le pidió una camiseta, sino ayuda para su pueblo inundado: Lionel Messi respondió a la conmovedora carta de una nena de Corrientes",
-   "link": "https://www.clarin.com/deportes/pidio-camiseta-ayuda-pueblo-inundado-lionel-messi-respondio-conmovedora-carta-nena-corrientes_0_qdaDUNGSg5.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/10/22/SCuiQ2yb98_1200x630__1.jpg",
-   "date": "2026-12-27T23:51:38+00:00"
   },
   {
    "title": "El sorprendente registro de Almada en River que deja atrás su paso por Europa",
@@ -394,52 +506,12 @@
    "date": "2026-12-27T23:50:57+00:00"
   },
   {
-   "title": "Juana Viale se despidió de los almuerzos tras seis años: por qué se va",
-   "link": "https://www.perfil.com/entretenimiento/juana-viale-se-despidio-de-los-almuerzos-tras-seis-anos-por-que-se-va-aT1SS3n4OPGy",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/f0bd1078b724-texto-del-parrafo-2026-12-27t202037551.webp",
-   "date": "2026-12-27T23:48:00+00:00"
-  },
-  {
-   "title": "Lali eclipsó los temas de gestión: ocupó ocho minutos de la entrevista y concentró el 28% de las interacciones",
-   "link": "https://www.perfil.com/politica/lali-eclipso-los-temas-de-gestion-ocupo-ocho-minutos-de-la-entrevista-y-concentro-el-28-de-las-interacciones-aJzPm3x7Jxxd",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/f4c129451564-uadra-22.webp",
-   "date": "2026-12-27T23:45:53+00:00"
-  },
-  {
-   "title": "El Malbrán y Laboratorios Bagó impulsan una alianza estratégica para fortalecer la detección de la resistencia a los antimicrobianos y reducir sus riesgos",
-   "link": "https://www.cronista.com/contenido-patrocinado/el-malbran-y-laboratorios-bago-impulsan-una-alianza-estrategica-para-fortalecer-la-deteccion-de-la-resistencia-a-los-antimicrobianos-y-reducir-sus-riesgos/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/RPE3GGHI4BDMPHHQPBUJIT5N6Y.jpg?auth=9b561fb20279f27afb8d446a1d3ee3f15fe7c50cb2d446b91df282143d33dcfd&smart=true&width=1200&height=900",
-   "date": "2026-12-27T23:45:04+00:00"
-  },
-  {
-   "title": "Turn the router antennas 30 degrees: what it’s for and when it can help if Wi-Fi is slow",
-   "link": "https://www.cronista.com/en/lifestyle/turn-the-router-antennas-30-degrees-what-its-for-and-when-it-can-help-if-wi-fi-is-slow/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/ZPABTYPKUJAWZKADMOC6JRPZCM.png?auth=660df79a183bfbb0e611eeb6a51f84aef7dceb838842754ffa2390132ab2ab6c&smart=true&width=1200&height=900",
-   "date": "2026-12-27T23:43:00+00:00"
-  },
-  {
    "title": "La medida que tomará Lanús para el Torneo Apertura: \"Vamos a habilitar los visitantes en todos los partidos\"",
    "link": "https://www.ole.com.ar/lanus/nicolasrusso-lanus-publicovisitante-partidos-torneoapertura-ligaprofesional_0_5MT8KA5nPl.html",
    "source": "Olé",
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2023/05/06/EtTZcNFKV_1200x630__1.jpg",
    "date": "2026-12-27T23:39:30+00:00"
-  },
-  {
-   "title": "Lionel Messi respondió el pedido de una nena que pidió ayuda por los inundados de Corrientes",
-   "link": "https://www.ambito.com/informacion-general/lionel-messi-respondio-el-pedido-una-nena-que-pidio-ayuda-los-inundados-corrientes-n6360069",
-   "source": "Ámbito",
-   "cat": "argentina",
-   "image": "https://media.ambito.com/p/57d2366091f38716ea871b2efaf6703a/adjuntos/239/imagenes/043/631/0043631095/1200x675/917x345:937x365/messi-portada.jpg",
-   "date": "2026-12-27T23:31:33+00:00"
   },
   {
    "title": "\"Súper amorosos\": vende chipá en Cariló y cumplió un sueño con dos campeones de River",
@@ -466,62 +538,6 @@
    "date": "2026-12-27T23:26:48+00:00"
   },
   {
-   "title": "La conmovedora revelación del Chapa Retegui: del oro olímpico a la carrera más importante de su vida",
-   "link": "https://www.clarin.com/deportes/conmovedora-revelacion-chapa-retegui-oro-olimpico-carrera-importante-vida_0_CKV6iH1cGL.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/12/27/W0mAztqZW_1200x630__1.jpg",
-   "date": "2026-12-27T23:22:36+00:00"
-  },
-  {
-   "title": "Culotta dijo que \"no le quedó grande\" el cargo de presidente, se refirió al mercado de pases y anunció reducciones importantes",
-   "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-culotta-presidente-hablo-crisis-economia-cuello-tripichio_0_zsIri6tbgX.html",
-   "source": "Olé",
-   "cat": "deportes",
-   "image": "https://www.ole.com.ar/images/2026/12/23/exiJ9Mj_l_1200x630__1.jpg",
-   "date": "2026-12-27T23:21:20+00:00"
-  },
-  {
-   "title": "El emotivo mensaje de Matías Palleiro a Jimena Barón tras su trasplante de riñón: \"Mi admiración hacia vos es total\"",
-   "link": "https://www.perfil.com/entretenimiento/el-emotivo-mensaje-de-matias-palleiro-a-jimena-baron-tras-su-trasplante-de-rinon-mi-admiracion-hacia-vos-es-total-aOMsj9G5r9PX",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/3f6f4abc9ba5-jimena.webp",
-   "date": "2026-12-27T23:20:04+00:00"
-  },
-  {
-   "title": "La debacle sindical y el trienio económico de Milei que culmina con un interrogante",
-   "link": "https://www.clarin.com/opinion/debacle-sindical-trienio-economico-milei-culmina-interrogante_0_4dxMgk0Jww.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/12/21/S86iR90_W_1200x630__1.jpg",
-   "date": "2026-12-27T23:20:01+00:00"
-  },
-  {
-   "title": "El conmovedor mensaje de Matías Palleiro a Jimena Barón tras el trasplante de riñón: \"Sigamos siendo un equipo, para toda la vida\"",
-   "link": "https://www.perfil.com/entretenimiento/el-conmovedor-mensaje-de-matias-palleiro-a-jimena-baron-tras-el-trasplante-de-rinon-sigamos-siendo-un-equipo-para-toda-la-vida-alV661N2FvKW",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/2a7ef9a94c2f-thyu.webp",
-   "date": "2026-12-27T23:19:54+00:00"
-  },
-  {
-   "title": "Corrupción en la AFA: apuntan contra un juez que usó pruebas falsas para favorecer a Pablo Toviggino",
-   "link": "https://www.clarin.com/politica/corrupcion-afa-apuntan-juez-uso-pruebas-falsas-favorecer-pablo-toviggino_0_joGLqUjZwI.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/03/11/DcH6kTLMp_1200x630__1.jpg",
-   "date": "2026-12-27T23:15:21+00:00"
-  },
-  {
-   "title": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
-   "link": "https://www.clarin.com/economia/precios-alimentos-aceleraron-inflacion-cerraria-diciembre-debajo-2_0_iXlm5REANz.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/02/06/1rkKAQxbI_1200x630__1.jpg",
-   "date": "2026-12-27T23:02:01+00:00"
-  },
-  {
    "title": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
    "link": "https://www.clarin.com/economia/precios-alimentos-aceleraron-inflacion-cerraria-diciembre-debajo-2_0_iXlm5REANz.html",
    "source": "Clarín Economía",
@@ -538,14 +554,6 @@
    "date": "2026-12-27T23:02:00+00:00"
   },
   {
-   "title": "La ilusión del 31",
-   "link": "https://www.clarin.com/opinion/ilusion-31_0_WJFmBnbO2X.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2025/12/30/5ThlgK94G_1200x630__1.jpg",
-   "date": "2026-12-27T23:00:56+00:00"
-  },
-  {
    "title": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
    "link": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -554,28 +562,12 @@
    "date": "2026-12-27T22:47:14+00:00"
   },
   {
-   "title": "Caricom se ofreció como mediador entre Cuba y EEUU ante el aumento de las tensiones",
-   "link": "https://www.ambito.com/mundo/caricom-se-ofrecio-como-mediador-cuba-y-eeuu-el-aumento-las-tensiones-n6360060",
-   "source": "Ámbito",
-   "cat": "argentina",
-   "image": "https://media.ambito.com/p/a2e715a534ae88d0cf27770ddc53714d/adjuntos/239/imagenes/043/843/0043843251/eeuu-cuba.jpeg",
-   "date": "2026-12-27T22:38:33+00:00"
-  },
-  {
    "title": "AGIP fijó el plazo de la Feria Fiscal de verano ¿qué implica para el contribuyente?",
    "link": "https://www.ambito.com/novedades-fiscales/agip-fijo-el-plazo-la-feria-fiscal-verano-que-implica-el-contribuyente-n6360045",
    "source": "Ámbito",
    "cat": "argentina",
    "image": "https://media.ambito.com/p/dd97bdabe0b16972b3fdf2fa23d491d7/adjuntos/239/imagenes/040/642/0040642671/agip-filialjpg.jpg",
    "date": "2026-12-27T21:59:26+00:00"
-  },
-  {
-   "title": "Donald Trump acusó a Cuba de fabricar misiles y aseguró: “Tenemos la oportunidad de liberar La Habana”",
-   "link": "https://tn.com.ar/internacional/2026/12/27/trump-acuso-a-cuba-de-fabricar-misiles-y-drones-en-secreto-tenemos-la-oportunidad-de-liberar-la-habana/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/BWBM4KBY2RC77BUYIO34GDYKUI.jpg?auth=ff89f440229ffce4227f3788ea11bfec489617cae794cdf54c792ebe26e43e8c",
-   "date": "2026-12-27T21:54:37+00:00"
   },
   {
    "title": "Interna oficial: Bullrich apuntó contra la Aduana por el aumento del contrabando",
@@ -608,14 +600,6 @@
    "cat": "espectaculos",
    "image": "https://www.clarin.com/img/2026/12/27/ofoppwK_4_1200x630__1.jpg",
    "date": "2026-12-27T19:34:35+00:00"
-  },
-  {
-   "title": "Lentejas verdes o marrones: qué diferencia hay y cuál conviene comprar",
-   "link": "https://www.cronista.com/informacion-gral/lentejas-verdes-o-marrones-que-diferencia-hay-y-cual-conviene-comprar/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/JS6FGFK7URF5RMFJCEI4JEL3JM.png?auth=9496cdc0a5681c5fa57597ecc6fbee6e2ebd98cf11181594d9229e4d81a3c15e&smart=true&width=1200&height=900",
-   "date": "2026-12-27T19:28:56+00:00"
   },
   {
    "title": "DJI quiere celebrar fin de año tirando el precio de su cámara de acción Osmo 4P",
@@ -666,28 +650,12 @@
    "date": "2026-12-27T17:27:22+00:00"
   },
   {
-   "title": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
-   "link": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f7d/live/aafc0280-e831-11f1-917e-35f1674fb52c.jpg",
-   "date": "2026-12-27T17:17:13+00:00"
-  },
-  {
    "title": "Primera inversión en 2027: todo lo que tenés que saber sobre el plazo fijo",
    "link": "https://www.ambito.com/economia/primera-inversion-2027-todo-lo-que-tenes-que-saber-el-plazo-fijo-n6359187",
    "source": "Ámbito Economía",
    "cat": "economia",
    "image": "https://media.ambito.com/p/226bb01ef4bc1707fe98ae4376ef6a56/adjuntos/239/imagenes/043/572/0043572192/1200x675/442x531:462x551/plazo-fijo-finanzas-1500-x-1000.png",
    "date": "2026-12-27T17:00:00+00:00"
-  },
-  {
-   "title": "Inundaciones en el Litoral: Karina Milei recorrió las zonas afectadas y el Gobierno desplegó más de 2.000 efectivos",
-   "link": "https://www.ambito.com/politica/karina-milei-y-diego-santilli-viajan-al-litoral-evaluar-las-consecuencias-el-nino-n6359930",
-   "source": "Ámbito",
-   "cat": "argentina",
-   "image": "https://media.ambito.com/p/e12ba4fcc23af8a6d77bb81b958b3f09/adjuntos/239/imagenes/043/857/0043857645/1200x675/820x421:840x441/karina-milei-juan-pablo-valdes-inundacion-litoral-corrientes.jpg",
-   "date": "2026-12-27T16:34:00+00:00"
   },
   {
    "title": "Rating del sábado: con Mirtha repetida y sin Andy, ¿qué fue lo más visto de un día con números alarmantes?",
@@ -730,14 +698,6 @@
    "date": "2026-12-27T14:12:31+00:00"
   },
   {
-   "title": "Escala la tensión en Cuba: EEUU restringe vuelos en Miami y refuerza su presencia militar en el Caribe",
-   "link": "https://www.ambito.com/mundo/tension-cuba-eeuu-restringe-vuelos-miami-y-refuerza-presencia-militar-la-zona-n6359966",
-   "source": "Ámbito",
-   "cat": "argentina",
-   "image": "https://media.ambito.com/p/d3704bb3f8f681dcf48f87bc988074ac/adjuntos/239/imagenes/043/857/0043857421/vuelos-eeuu.jpg",
-   "date": "2026-12-27T13:21:00+00:00"
-  },
-  {
    "title": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
    "link": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -764,18 +724,18 @@
   {
    "title": "Giro comercial: EEUU desplazó a China como principal destino de las exportaciones y dejó un superávit de u$s3.310 millones",
    "link": "https://www.ambito.com/economia/giro-comercial-eeuu-desplazo-china-como-destino-las-exportaciones-y-dejo-un-superavit-us3310-millones-n6359951",
-   "source": "Ámbito",
-   "cat": "argentina",
-   "image": "https://media.ambito.com/p/67bb2c74b803a94cd81f7dd3e17589dc/adjuntos/239/imagenes/043/857/0043857409/1200x675/736x334:756x354/exportaciones-comercio-exterior-eeuu-estados-unidos-argentina-china.jpg",
-   "date": "2026-12-27T12:02:00+00:00"
-  },
-  {
-   "title": "Giro comercial: EEUU desplazó a China como principal destino de las exportaciones y dejó un superávit de u$s3.310 millones",
-   "link": "https://www.ambito.com/economia/giro-comercial-eeuu-desplazo-china-como-destino-las-exportaciones-y-dejo-un-superavit-us3310-millones-n6359951",
    "source": "Ámbito Economía",
    "cat": "economia",
    "image": "https://media.ambito.com/p/67bb2c74b803a94cd81f7dd3e17589dc/adjuntos/239/imagenes/043/857/0043857409/1200x675/736x334:756x354/exportaciones-comercio-exterior-eeuu-estados-unidos-argentina-china.jpg",
    "date": "2026-12-27T12:02:00+00:00"
+  },
+  {
+   "title": "Empresas al límite: los concursos y las quiebras que marcaron la economía argentina en 2026",
+   "link": "https://www.ambito.com/negocios/empresas-al-limite-los-concursos-y-las-quiebras-que-marcaron-la-economia-argentina-2026-n6358128",
+   "source": "Ámbito",
+   "cat": "argentina",
+   "image": "https://media.ambito.com/p/d97015b5d7a6a3cabd79a1573896e4eb/adjuntos/239/imagenes/043/627/0043627521/1200x675/701x398:721x418/caida-industria-textil.png",
+   "date": "2026-12-27T11:00:00+00:00"
   },
   {
    "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
@@ -784,14 +744,6 @@
    "cat": "mundo",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1848/live/2df58c70-fd3f-11f1-83aa-1be806eb3ef7.png",
    "date": "2026-12-27T10:47:53+00:00"
-  },
-  {
-   "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-   "link": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-27T09:21:42+00:00"
   },
   {
    "title": "Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir la actividad, dos objetivos que entrarán en tensión”",
@@ -842,14 +794,6 @@
    "date": "2026-12-27T09:00:49+00:00"
   },
   {
-   "title": "La Corte, las jubilaciones y el impuesto a las Ganancias",
-   "link": "https://www.clarin.com/economia/corte-jubilaciones-impuesto-ganancias_0_dYJ29gBsVA.html",
-   "source": "Clarín Economía",
-   "cat": "economia",
-   "image": "https://www.clarin.com/img/2018/10/29/qtt-ThMjL_1200x630__1.jpg",
-   "date": "2026-12-27T09:00:48+00:00"
-  },
-  {
    "title": "Los ultrasonidos podrían ayudarnos a reaccionar con mayor serenidad ante situaciones amenazantes",
    "link": "https://muyinteresante.okdiario.com/ciencia/ultrasonidos-cerebro-serenidad-situaciones-amenazantes.html",
    "source": "Muy Interesante",
@@ -864,6 +808,14 @@
    "cat": "mundo",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fdb/live/cb436f90-0098-11f2-a51a-1587727b1656.jpg",
    "date": "2026-12-27T05:02:38+00:00"
+  },
+  {
+   "title": "Javier Milei ante los desafíos de 2027: consolidar el capital político, contener la interna y despejar los nubarrones económicos",
+   "link": "https://www.ambito.com/politica/javier-milei-los-desafios-2027-consolidar-el-capital-politico-contener-la-interna-y-despejar-los-nubarrones-economicos-n6359937",
+   "source": "Ámbito",
+   "cat": "argentina",
+   "image": "https://media.ambito.com/p/77a96aa9dd08c1b6abc57899a551bfd1/adjuntos/239/imagenes/043/810/0043810334/1200x675/2046x857:2066x877/javier-milei-foto-alta.jpg",
+   "date": "2026-12-27T03:00:00+00:00"
   },
   {
    "title": "Elecciones 2027: seis provincias ya se despegaron de Nación y votarán en el primer semestre",
@@ -954,22 +906,6 @@
    "date": "2026-12-26T14:33:34+00:00"
   },
   {
-   "title": "Arqueólogos descubren en dos cuevas australianas miles de huesos que desafían las teorías sobre la supervivencia humana hace 45.000 años",
-   "link": "https://muyinteresante.okdiario.com/historia/cazadores-prehistoricos-australia-alimentacion-50000-anos.html",
-   "source": "Muy Interesante",
-   "cat": "ciencia",
-   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/hallazgo-australia-cazadores-og.jpg",
-   "date": "2026-12-26T14:02:00+00:00"
-  },
-  {
-   "title": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
-   "link": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f14b/live/24320f70-e8f8-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-26T12:37:23+00:00"
-  },
-  {
    "title": "La nueva historia de Marcelo Birmajer: El cortejo (segunda y última parte)",
    "link": "https://www.clarin.com/espectaculos/nueva-historia-marcelo-birmajer-cortejo-segunda-ultima-parte_0_qQtG8axUhe.html",
    "source": "Clarín Espectáculos",
@@ -1010,14 +946,6 @@
    "date": "2026-12-25T21:06:00+00:00"
   },
   {
-   "title": "Nación giró $19.500 millones para cinco provincias para reforzar las respuestas por las inundaciones",
-   "link": "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741",
-   "source": "Ámbito Economía",
-   "cat": "economia",
-   "image": "https://media.ambito.com/p/55b841779574bb39abd168538ccf921a/adjuntos/239/imagenes/043/844/0043844953/1200x675/smart/formosa-capital-inundacion.jpg",
-   "date": "2026-12-25T20:33:00+00:00"
-  },
-  {
    "title": "No veas \"Tiempos modernos\": Chaplin la pifió mal con la profecía robótica",
    "link": "https://www.clarin.com/espectaculos/veas-tiempos-modernos-chaplin-pifio-mal-profecia-robotica_0_b1OapUgsSy.html",
    "source": "Clarín Espectáculos",
@@ -1026,20 +954,12 @@
    "date": "2026-12-25T20:11:20+00:00"
   },
   {
-   "title": "Qué significa que un huevo sea blanco o marrón: la diferencia que tenés que conocer antes de comprarlos",
-   "link": "https://www.cronista.com/informacion-gral/que-significa-que-un-huevo-sea-blanco-o-marron-la-diferencia-que-tenes-que-conocer-antes-de-comprarlos/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/Z6NUKNIWNRDBXIUH5CZGLXVRCE.jpg?auth=1ac12e96cc865f8d37212e661ca3369799d55aa4283bda92eaf87152fb8b0ae6&smart=true&width=1200&height=900",
-   "date": "2026-12-10T14:49:31+00:00"
-  },
-  {
-   "title": "Qué significa dejar los cubiertos en forma de cruz sobre el plato y cuándo hacerlo",
-   "link": "https://www.cronista.com/mexico/actualidad-mx/que-significa-dejar-los-cubiertos-en-forma-de-cruz-sobre-el-plato-y-cuando-hacerlo/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/CCGH2R5FIJEGVGZNN75GD7YK5Q.jpg?auth=0963495681c64b0943fd6ffc4e7c0a3ce28cf9425dcb2df1ed36a03e36aa863a&smart=true&width=1200&height=900",
-   "date": "2026-08-24T14:07:16+00:00"
+   "title": "Trump anuncia que EE.UU. lanzó un \"ataque de precisión\" contra Cuba",
+   "link": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14b8/live/a10d2cf0-0293-11f2-857b-116d6e26972c.png",
+   "date": ""
   }
  ]
 }
