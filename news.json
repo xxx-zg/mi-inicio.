@@ -1,21 +1,389 @@
 {
- "updated": "2027-01-01T02:20:25.678875+00:00",
+ "updated": "2027-01-01T09:58:53.591167+00:00",
  "items": [
   {
-   "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 31 de diciembre",
-   "link": "https://tn.com.ar/economia/2026/12/31/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-31-de-diciembre/",
+   "title": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este viernes 1 de enero",
+   "link": "https://tn.com.ar/economia/2027/01/01/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-viernes-1-de-enero/",
    "source": "TN",
    "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/BKWRKFNEVFGN5JPRHRH4Q6IBZI.jpg?auth=e403df972a5c7afdccd0e44859cebd8e7a657ff1f6134bd6d330d78b242d4bef",
-   "date": "2027-01-01T02:00:34+00:00"
+   "image": "https://tn.com.ar/resizer/v2/FFBWSHWVUFEN7OVKCXYNUZKKFI.jpg?auth=a0ad83c89da4908e98d35d7dce0472bbd45c55b83a4d7ef5dc3037bb091988c5",
+   "date": "2027-01-01T09:46:33+00:00"
+  },
+  {
+   "title": "Leeds vs Everton en vivo por la fecha 19 de la Premier League: hora, dónde ver y formaciones",
+   "link": "https://tn.com.ar/deportes/futbol/2027/01/01/leeds-vs-everton-en-vivo-por-la-fecha-19-de-la-premier-league-hora-donde-ver-y-formaciones/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/IWJFCBZMAVEGBMQA5KBE2F27YI.jpg?auth=365f8faa0b74b5fbe11d4cbc51192daeceb4657ea6bcdf2069f068bdf3901459",
+   "date": "2027-01-01T09:33:26+00:00"
+  },
+  {
+   "title": "Qué debe tener un botiquín de vacaciones y qué medicamentos conviene evitar sin indicación médica",
+   "link": "https://tn.com.ar/salud/bienestar/2027/01/01/que-debe-tener-un-botiquin-de-vacaciones-y-que-medicamentos-conviene-evitar-sin-indicacion-medica/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/LUBKUDY4HZCJHPPA56PSOEQEDA.png?auth=89f1746308ea77f78f1827604021be75344f208a563a2ad1830103cb66d178a9",
+   "date": "2027-01-01T09:30:00+00:00"
+  },
+  {
+   "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+   "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg",
+   "date": "2027-01-01T09:12:11+00:00"
+  },
+  {
+   "title": "Por qué el azul es el color que más se resiste a los fuegos artificiales",
+   "link": "https://muyinteresante.okdiario.com/ciencia/quimica-pirotecnia-verde-dificultad-color-azul.html",
+   "source": "Muy Interesante",
+   "cat": "ciencia",
+   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a2612311146-quimica-pirotecnia-verde-dificultad-color-azul-portada-og.jpg",
+   "date": "2027-01-01T09:05:00+00:00"
+  },
+  {
+   "title": "Sergio Vainman: los secretos detrás de Montaña rusa, La banda del Golden Rocket y de la polémica Zona de riesgo",
+   "link": "https://www.lanacion.com.ar/espectaculos/personajes/sergio-vainman-los-secretos-de-uno-de-los-autores-de-montana-rusa-la-banda-del-golden-rocket-y-de-la-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/ZD6264FKBZHITLED57NXN4WVTA.JPG?auth=e8421c793d492c119a87868cdf95737f30f28b40a4b980e76b8a08a4f6327c0c&smart=true&width=2000&height=1333",
+   "date": "2027-01-01T09:00:01+00:00"
+  },
+  {
+   "title": "El Superniño ya golpea a la economía argentina más allá del campo",
+   "link": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/PYBF6XF47RDK5H6AFDXHAWBLDY.jpg?auth=a3de07aa5286beec53a25f6263f9e757d66cdcb404ec9fdbb4dd071966818eb0&smart=true&width=2000&height=1333",
+   "date": "2027-01-01T09:00:01+00:00"
+  },
+  {
+   "title": "Mauricio Asta: la carrera que dejó inconclusa, su mirada sobre MasterChef y las ganas de regresar a la televisión",
+   "link": "https://www.lanacion.com.ar/espectaculos/personajes/mauricio-asta-la-carrera-que-dejo-inconclusa-su-mirada-sobre-masterchef-y-las-ganas-de-regresar-a-la-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/VY34MYNCEJA7BCH553TLRXCERU.jpg?auth=7dec40dcceb4a81c55dbb702c676e0d7cbe310464f8d6772481c3cdd348d68cf&smart=true&width=2000&height=1333",
+   "date": "2027-01-01T09:00:00+00:00"
+  },
+  {
+   "title": "El pueblito europeo de más de 2.000 habitantes en el que las mujeres viven más y tienen más posibilidades de llegar a los 100 años",
+   "link": "https://www.cronista.com/informacion-gral/el-pueblito-europeo-de-mas-de-2000-habitantes-en-el-que-las-mujeres-viven-mas-y-tienen-mas-posibilidades-de-llegar-a-los-100-anos/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/ORJVSI2FOVBZROFIDNJBKKJ76A.jpeg?auth=b8d95ac5bab0b854913bd214e706ff91e67d5a07f1d59085a488b3ae3e20d7f3&smart=true&width=1200&height=900",
+   "date": "2027-01-01T08:59:00+00:00"
+  },
+  {
+   "title": "Más de 10 marcas internacionales llegaron a la Argentina y otras cadenas preparan su desembarco para 2027",
+   "link": "https://tn.com.ar/economia/2027/01/01/mas-de-10-marcas-internacionales-llegaron-a-la-argentina-y-otras-cadenas-preparan-su-desembarco-para-2027/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/4LZY3Q2S5ZB3LE7CUPPYBGBXJY.jpg?auth=2416ab7e0eb6176c9009d9a2833ccd36810216631a7f6239486537b2cf3f9bc4",
+   "date": "2027-01-01T08:58:00+00:00"
+  },
+  {
+   "title": "Milei inicia el año electoral con un gesto al campo, pero los productores reclaman acelerar la eliminación de las retenciones",
+   "link": "https://tn.com.ar/economia/2027/01/01/milei-inicia-el-ano-electoral-con-un-gesto-al-campo-pero-los-productores-reclaman-acelerar-la-eliminacion-de-las-retenciones/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/K5GJJWRTFZDURC35NRIN5KZ4Y4.jpg?auth=cf7130e2b5e53dc57d1aae03742bda4f9cb8ec9993005f610bbfaa0fc72f9a1d",
+   "date": "2027-01-01T08:57:00+00:00"
+  },
+  {
+   "title": "Impuesto a las Ganancias y Monotributo 2027: cuánto subirían a partir de enero con la nueva actualización por inflación",
+   "link": "https://tn.com.ar/economia/2027/01/01/impuesto-a-las-ganancias-y-monotributo-2027-cuanto-subirian-a-partir-de-enero-con-la-nueva-actualizacion-por-inflacion/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/24DMPYGPOBDVJP4DULA6REVPZQ.jpg?auth=03d70cd4c771bc6d5994966e37d86aa9a47c1ded34f8b4ab82e076ed64347bfd",
+   "date": "2027-01-01T08:56:00+00:00"
+  },
+  {
+   "title": "El Gobierno consolidó su poder en el Congreso, pero enfrentó tensiones por los fondos para universidades y discapacidad",
+   "link": "https://tn.com.ar/politica/2027/01/01/el-gobierno-consolido-su-poder-en-el-congreso-pero-enfrento-tensiones-por-los-fondos-para-universidades-y-discapacidad/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/PM7CMZVH5FDZVIIV2S5NRZ2WJU.jpg?auth=bfe7cc061addefdc2ec5cd740736c83341958ff14594f8d7faeef10405df3fd4",
+   "date": "2027-01-01T08:55:00+00:00"
+  },
+  {
+   "title": "La agenda deportiva de 2027: tres Mundiales y los Juegos Panamericanos, los grandes desafíos argentinos",
+   "link": "https://tn.com.ar/deportes/polideportivo/2027/01/01/la-agenda-deportiva-de-2027-tres-mundiales-y-los-juegos-panamericanos-los-grandes-desafios-argentinos/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/IVRROQNJV5BEFMARPJRCY2S37A.jpg?auth=cb4701bd762265a8ef84aa3d71ebd2a00762f21ff98c82261e9431245b8d520a",
+   "date": "2027-01-01T08:51:00+00:00"
+  },
+  {
+   "title": "Consumo de fin de año: qué priorizan los argentinos a la hora de comprar y cómo organizan sus gastos",
+   "link": "https://tn.com.ar/economia/2027/01/01/consumo-de-fin-de-ano-que-priorizan-los-argentinos-a-la-hora-de-comprar-y-como-organizan-sus-gastos/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/437LGSE6TFGAZCL3UY6ZKMJXIY.jpg?auth=3379b5a0ed760ec54905d5e5757d94ad131348fa397de97e70285b08fd0d8f80",
+   "date": "2027-01-01T08:50:00+00:00"
+  },
+  {
+   "title": "Por disposición de la Sedatu, otorgarán apoyos para vivienda en 2027 para afectados por desastres naturales y otras familias vulnerables",
+   "link": "https://www.cronista.com/mexico/finanzas-economia/por-disposicion-de-la-sedatu-otorgaran-apoyos-para-vivienda-en-2027-para-afectados-por-desastres-naturales-y-otras-familias-vulnerables/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/K5QRK7TMANBGXKTPZQCRHB6I6Q.jpg?auth=bcd50056e0ccd99d1332d15b3420fa2452e0b3175911e77eda63416c26e0d774&smart=true&width=1200&height=900",
+   "date": "2027-01-01T08:47:00+00:00"
+  },
+  {
+   "title": "Calendario deportivo 2027: los grandes eventos mundiales y el camino de los atletas argentinos hacia Los Ángeles 2028",
+   "link": "https://www.clarin.com/deportes/calendario-deportivo-2027-grandes-eventos-mundiales-camino-atletas-argentinos-angeles-2028_0_TRVhQ59Qw7.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/11/30/7SzTxUKkV_1200x630__1.jpg",
+   "date": "2027-01-01T08:46:01+00:00"
+  },
+  {
+   "title": "Es argentina, fue jugadora en San Telmo y Benfica de Portugal y hoy practica fútbol gaélico, el deporte sensación de Irlanda",
+   "link": "https://www.clarin.com/deportes/argentina-jugadora-san-telmo-benfica-portugal-hoy-practica-futbol-gaelico-deporte-sensacion-irlanda_0_HNzLsOOvHi.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/23/huIUR6q0K_1200x630__1.jpg",
+   "date": "2027-01-01T08:34:01+00:00"
+  },
+  {
+   "title": "Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de enero de 2027",
+   "link": "https://www.lanacion.com.ar/estados-unidos/texas/aumenta-el-seguro-social-en-texas-cuanto-cobrara-un-jubilado-a-partir-del-1-de-enero-de-2027-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/PWVQNCCLWVBPTBE3WIFUKSO2O4.jpg?auth=b78043f36f417befa256f5ce926a8380b611acb7f459c3f5b01905fc69ba58bd&smart=true&width=2000&height=1333",
+   "date": "2027-01-01T08:30:00+00:00"
+  },
+  {
+   "title": "Santa María, Madre de Dios: la solemne fiesta mariana que inaugura el año nuevo bajo la bendición de la paz",
+   "link": "https://www.perfil.com/sociedad/que-santo-se-recuerda-hoy-1-de-enero-a50-aVQVU3h4ggPO",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/4ed34a9cc01c-maria-y-el-nino-bendicion-de-paz.webp",
+   "date": "2027-01-01T08:30:00+00:00"
+  },
+  {
+   "title": "La falla de San Jacinto muestra que los terremotos profundos casi no tienen réplicas",
+   "link": "https://muyinteresante.okdiario.com/ciencia/falla-san-jacinto-terremotos-profundos-sin-replicas.html",
+   "source": "Muy Interesante",
+   "cat": "ciencia",
+   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a2612291059-catalogo-sismico-falla-san-jacinto-replicas-profundidad-portada-og.jpg",
+   "date": "2027-01-01T08:30:00+00:00"
+  },
+  {
+   "title": "Eclipses, superlunas y lluvias de meteoros: todos los fenómenos astronómicos que iluminarán el cielo en 2027",
+   "link": "https://www.clarin.com/internacional/eclipses-superlunas-lluvias-meteoros-fenomenos-astronomicos-iluminaran-cielo-2027_0_vUnpL6VKwQ.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/31/VBIsZue2n_1200x630__1.jpg",
+   "date": "2027-01-01T08:24:01+00:00"
+  },
+  {
+   "title": "La historia de Verónica: cambió las comodidades de la ciudad y eligió vivir lejos de la civilización, en una comunidad remota a la cual solo se llega en barco o hidroavión",
+   "link": "https://www.clarin.com/estados-unidos/historia-veronica-cambio-comodidades-ciudad-eligio-vivir-lejos-civilizacion-comunidad-remota-solo-llega-barco-hidroavion_0_LujIyTff7O.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/23/2qqxVk9dS_1200x630__1.jpg",
+   "date": "2027-01-01T08:24:01+00:00"
+  },
+  {
+   "title": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+   "link": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0241/live/8e3e6890-05b9-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2027-01-01T08:23:53+00:00"
+  },
+  {
+   "title": "La curiosa historia detrás de este palacio italiano del siglo XV en ruinas que se reconstruyó “sin maquillaje”",
+   "link": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/la-curiosa-historia-detras-de-este-palacio-italiano-del-siglo-xv-en-ruinas-que-se-reconstruyo-sin-nid31122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/E3PQHK5K3JFKLFUEBRV2TLMGFI.jpg?auth=220a715ae9563e04c8a54ea37c2d5db665395ddb7eca8bc78f0979f88c782bce&smart=true&width=2000&height=1333",
+   "date": "2027-01-01T08:17:00+00:00"
+  },
+  {
+   "title": "Samuel, el niño colombiano de 12 años que carga enjambres de abejas sobre su cuerpo: \"Tengo a las protagonistas de la vida\"",
+   "link": "https://www.clarin.com/internacional/samuel-nino-colombiano-12-anos-carga-enjambres-abejas-cuerpo-protagonistas-vida_0_bCsskXl1fu.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/31/v1yyAOUt1_1200x630__1.jpg",
+   "date": "2027-01-01T08:00:01+00:00"
+  },
+  {
+   "title": "El efecto del nuevo comienzo: trucos para sostener lo que te propongas",
+   "link": "https://www.clarin.com/buena-vida/efecto-nuevo-comienzo-trucos-sostener-propongas_0_EpIbAq5v6V.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2022/08/11/FRvaT4m_M_1200x630__1.jpg",
+   "date": "2027-01-01T08:00:00+00:00"
+  },
+  {
+   "title": "Después de Año Nuevo: cómo ayudar al organismo a recuperarse y qué hacer sin recurrir a dietas detox",
+   "link": "https://www.lanacion.com.ar/sociedad/despues-de-navidad-como-ayudar-al-organismo-a-recuperarse-y-que-hacer-sin-recurrir-a-dietas-detox-nid25122026/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/BVFYKOP72REGVLA6BLFFV5OH2Q.JPG?auth=dceb7d820f6bc5ff2590fac658d3f703f8203e4dcd67f72970d007b32d38bd46&smart=true&width=2000&height=1333",
+   "date": "2027-01-01T08:00:00+00:00"
+  },
+  {
+   "title": "Año Nuevo y alcohol: qué le pasa al cuerpo cuando tomamos en exceso durante los festejos",
+   "link": "https://www.lanacion.com.ar/sociedad/ano-nuevo-y-alcohol-que-le-pasa-al-cuerpo-cuando-tomamos-en-exceso-durante-los-festejos-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/VSPWJAE5O5GD5OG3IQWMSDF3T4.png?auth=3ec6b3a611ff6d78e9e389f8abb2e709a46fd15e845c29356fbec5690d9d9dd5&smart=true&width=909&height=508",
+   "date": "2027-01-01T08:00:00+00:00"
+  },
+  {
+   "title": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
+   "link": "https://www.bbc.com/mundo/articles/cmdee277j9npo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/598f/live/acb77860-0470-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2027-01-01T07:31:32+00:00"
+  },
+  {
+   "title": "Matías Prats Jr., sobre su relación con Cataluña: \"Aprendí el himno del Barça con 7 añitos y como he tenido novias catalanas, lo he ido practicando\"",
+   "link": "https://www.clarin.com/internacional/matias-prats-jr-relacion-cataluna-aprendi-himno-barca-7-anitos-novias-catalanas-ido-practicando_0_fXYrK4lyu3.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/28/4GcvQUJ1S_1200x630__1.jpg",
+   "date": "2027-01-01T07:30:00+00:00"
+  },
+  {
+   "title": "Alejandro Martín, centenario de 101 años: \"Soy de buen comer, menos las lentejas que no me han gustado nunca, me gusta el morro en salsa y echarme un vinillo\"",
+   "link": "https://www.clarin.com/internacional/alejandro-martin-centenario-101-anos-buen-comer-lentejas-gustado-gusta-morro-salsa-echarme-vinillo_0_IaHwKIrD5K.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/30/OI87KCRtc_1200x630__1.jpg",
+   "date": "2027-01-01T07:02:00+00:00"
+  },
+  {
+   "title": "Dólar blue hoy: a cuánto cotiza este viernes 01 de enero",
+   "link": "https://www.clarin.com/economia/dolar-blue-hoy-cotiza-viernes-01-enero_0_WlXkL1w8yJ.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2020/05/12/K71HaG3_h_1200x630__1.jpg",
+   "date": "2027-01-01T07:00:07+00:00"
   },
   {
    "title": "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1° de enero",
    "link": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/",
    "source": "La Nación",
    "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/HFIAGUY4NBGKXIPHYFYCJ4UNWM.JPG?auth=4a2d3bf118cd3231f5fe4b54de5965b021d142ea2d2bde39d2b986b61cfc8b93&smart=true&width=2000&height=1333",
-   "date": "2027-01-01T01:49:43+00:00"
+   "image": "https://resizer.glanacion.com/resizer/v2/TWIKJHPVEVFMJA5PSHP2NQLIKM.JPG?auth=c84c36e32e63ffbf8907ca08b3f0ba33ef92f3811bceac19938e5d13f4a91106&smart=true&width=7917&height=5278",
+   "date": "2027-01-01T07:00:00+00:00"
+  },
+  {
+   "title": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/74T4DY7B2NAA3L2QZIFSNOVFVI.jpg?auth=ac2a8bcb77f3809009b44e3fca2b36c6addc28ffbbdb613d9daee2e40156159f&smart=true&width=2000&height=1334",
+   "date": "2027-01-01T07:00:00+00:00"
+  },
+  {
+   "title": "Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró que “vencerán los obstáculos”",
+   "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-reactivo-la-ley-de-control-comunista-de-1954-nid01012027/",
+   "source": "La Nación",
+   "cat": "argentina",
+   "image": "https://resizer.glanacion.com/resizer/v2/UQ33HZZX2RGNLERW75TE3UQQIQ.jpg?auth=922a39266e6ff4efb67c499a99fb7ab1902067b1bd25ac24089d33e15336480e&smart=true&width=2922&height=1948",
+   "date": "2027-01-01T07:00:00+00:00"
+  },
+  {
+   "title": "Calendario de pagos por discapacidad del Departamento de Asuntos de Veteranos: en 2027, recibirán dos cheques mensuales en estas fechas de abril, julio y diciembre",
+   "link": "https://www.clarin.com/estados-unidos/calendario-pagos-discapacidad-departamento-asuntos-veteranos-2027-recibiran-cheques-mensuales-fechas-abril-julio-diciembre_0_fLaxbYIzdB.html",
+   "source": "Clarín",
+   "cat": "argentina",
+   "image": "https://www.clarin.com/img/2026/12/31/arMCCQxed_1200x630__1.jpg",
+   "date": "2027-01-01T06:58:00+00:00"
+  },
+  {
+   "title": "Regreso a clase 2027: estos alumnos deberán volver a las aulas un día antes que los de primaria y secundaria",
+   "link": "https://www.cronista.com/mexico/actualidad-mx/regreso-a-clase-2027-estos-alumnos-deberan-volver-a-las-aulas-un-dia-antes-que-los-de-primaria-y-secundaria/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/AGEOMNX7AFFVBDCXFJWUYU6ROU.jpg?auth=955c0f4b7967b8bce3cf5fe258eafc218d0389a7b2d2128dfb4fe59faff410f9&smart=true&width=1200&height=900",
+   "date": "2027-01-01T06:58:00+00:00"
+  },
+  {
+   "title": "Trump dejó abiertas nuevas acciones militares contra Cuba y dijo que los Castro “se acabarán yendo”",
+   "link": "https://www.perfil.com/internacional/trump-no-descarto-nuevos-ataques-contra-cuba-y-pronostico-el-fin-del-regimen-aHQTG7S3FFPG",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/83a774793216-afp20261224e3dr3qlv4highresuspresidentdonaldtrumpmakeschristmasevecallston.webp",
+   "date": "2027-01-01T06:17:42+00:00"
+  },
+  {
+   "title": "Atención conductores que viajen en verano | El Gobierno confirmó la renovación de dos rutas claves y advierten por demoras en el puente General Belgrano",
+   "link": "https://www.cronista.com/informacion-gral/atencion-conductores-que-viajen-en-verano-el-gobierno-confirmo-la-renovacion-de-dos-rutas-claves-y-advierten-por-demoras-en-el-puente-general-belgrano/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/MAMASEEGVNAXHLJ4H4SXUY7ABQ.jpeg?auth=d1aaba4b3103836d8b2b575dabb675ad36fac1c4dc49b2a851cd95217daa2435&smart=true&width=1200&height=900",
+   "date": "2027-01-01T05:53:00+00:00"
+  },
+  {
+   "title": "Villarruel volvió a diferenciarse de Milei en su saludo a través de X; Bullrich y Kicillof también marcaron sus posturas.",
+   "link": "https://www.perfil.com/politica/villarruel-volvio-a-marcar-distancia-de-milei-en-x-bullrich-y-kicillof-saludaron-tambien.-apqvk4A0motR",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/6362f11a59e2-victoria-villarruel-y-javier-milei-1716234.jpg",
+   "date": "2027-01-01T05:32:13+00:00"
+  },
+  {
+   "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+   "link": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "cat": "mundo",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e6f/live/aa1fb540-051a-11f2-8c99-63d4bb1b0bbe.jpg",
+   "date": "2027-01-01T04:58:15+00:00"
+  },
+  {
+   "title": "Lo confirmó la Suprema Corte | La pensión alimentaria debe alcanzar los gastos por educación, salud, vivienda y recreación, no solo comida",
+   "link": "https://www.cronista.com/mexico/finanzas-economia/lo-confirmo-la-suprema-corte-la-pension-alimentaria-debe-alcanzar-los-gastos-por-educacion-salud-vivienda-y-recreacion-no-solo-comida/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/NMS6U4SHBRC3BOLBR7WFRATYHU.jpg?auth=bf021c8b0caa3eb2f4fa4dbd307cb8f09822b9ade4c18f472a04705f263d7221&smart=true&width=1200&height=900",
+   "date": "2027-01-01T04:29:00+00:00"
+  },
+  {
+   "title": "Putting a bowl of vinegar in the kitchen cabinets: what it’s for and why it’s recommended",
+   "link": "https://www.cronista.com/en/lifestyle/putting-a-bowl-of-vinegar-in-the-kitchen-cabinets-what-its-for-and-why-its-recommended/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/2KDFOYG5S5GXNAZVZTBGQHIV7M.png?auth=e9cae123bf58122f1fa7ea6d99936054ffcdce4c8eeb845ed9e26a1a99e9d8b7&smart=true&width=1200&height=900",
+   "date": "2027-01-01T04:11:00+00:00"
+  },
+  {
+   "title": "Milei admitió que millones aún esperan “que la recuperación llegue de lleno a su casa” y prometió un salto en 2027.",
+   "link": "https://www.perfil.com/politica/milei-admitio-que-millones-aun-esperan-que-la-recuperacion-llegue-de-lleno-a-su-casa-y-prometio-un-salto-en-2027.-akt1O7r0Pusm",
+   "source": "Perfil",
+   "cat": "argentina",
+   "image": "https://media.perfil.com/prod/images/gm_preview/4f183327a634-milei.webp",
+   "date": "2027-01-01T03:44:48+00:00"
+  },
+  {
+   "title": "Dólar blue hoy: a cuánto cotiza este viernes 1 de enero con el MEP y el CCL",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-viernes-1-de-enero-con-el-mep-y-el-ccl/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/7SDAA6JGBFF4VMKND7JAZ7WEP4.jpg?auth=4c72478fca01a1e73e7b9697e1581e5c9f7967627d7a57315e5b2ead4e6ea8b7&smart=true&width=1200&height=900",
+   "date": "2027-01-01T03:00:00+00:00"
+  },
+  {
+   "title": "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este viernes 1 de enero",
+   "link": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-1-de-enero/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/JGYIVC7AXFF7NPFDJITRFDTX2E.jpg?auth=14be8f4b97129c01f659a6ebb178fc0c19c1a6f83bc83312aa862a16e675468c&smart=true&width=1200&height=900",
+   "date": "2027-01-01T03:00:00+00:00"
+  },
+  {
+   "title": "Putting aluminum foil on the bottom of the freezer: what it is for and why it is recommended",
+   "link": "https://www.cronista.com/en/lifestyle/putting-aluminum-foil-on-the-bottom-of-the-freezer-what-it-is-for-and-why-it-is-recommended/",
+   "source": "El Cronista",
+   "cat": "economia",
+   "image": "https://www.cronista.com/resizer/v2/XMFCQX4XDNG65K3WC25NW6P574.jpg?auth=9506aaa9a8c975e6416c981489aa6c98f2e10df53776ced58b03ed2a8bc8b4a4&smart=true&width=1200&height=900",
+   "date": "2027-01-01T02:53:00+00:00"
   },
   {
    "title": "Putting a jar of used coffee grounds in the fridge: what it’s for and why it works",
@@ -24,206 +392,6 @@
    "cat": "economia",
    "image": "https://www.cronista.com/resizer/v2/2GHJVN2S4JGOVMITTJZJR3YX4I.png?auth=375e8264852e7e0953eb9408d5a02f1a5afcd10f9165a3a47c7f62dd395de868&smart=true&width=1200&height=900",
    "date": "2027-01-01T01:39:00+00:00"
-  },
-  {
-   "title": "Green Card e ICE: cómo pueden influir delitos menores de hace décadas en los procesos de deportación",
-   "link": "https://www.clarin.com/estados-unidos/green-card-ice-pueden-influir-delitos-menores-hace-decadas-procesos-deportacion_0_NzBID49oJP.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2025/07/29/geBbP8Rhb_1200x630__1.jpg",
-   "date": "2027-01-01T01:25:57+00:00"
-  },
-  {
-   "title": "José, 104 años: “Mi plato favorito son los huevos fritos con pisto y como mucha fruta y dulce, pero nada industrial”",
-   "link": "https://www.lanacion.com.ar/lifestyle/cuidado-cuerpo-belleza/jose-104-anos-como-mucha-fruta-y-dulce-pero-nada-industrial-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/QM3NEWXPINFVNGPOVHZWD7GJZU.png?auth=12b09a2363dc6f5a22c002653594452492b575b838d4faf62d21f5c7823f31d6&smart=true&width=2000&height=1333",
-   "date": "2027-01-01T01:16:00+00:00"
-  },
-  {
-   "title": "Tras la distinción a Leandro Paredes como “Rey de América”, se quejó Carlos Miguel, de Palmeiras",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/tras-la-distincion-a-leandro-paredes-como-rey-de-america-se-quejo-carlos-miguel-de-palmeiras-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/WGUWE5ZWVVGG7MRNWEYVLWP73E.JPEG?auth=a48b8435463426bcb1e9f848e1f0b2f315c2e8385876d4859cc4168422ac9242&smart=true&width=1432&height=955",
-   "date": "2027-01-01T01:13:25+00:00"
-  },
-  {
-   "title": "Spraying windows and mirrors with white vinegar and water: what it’s for and what precautions to take",
-   "link": "https://www.cronista.com/en/lifestyle/spraying-windows-and-mirrors-with-white-vinegar-and-water-what-its-for-and-what-precautions-to-take/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/JHORTSF7XJB3LIW765JZ4LACQY.png?auth=040c7fb2e0ba7697a8418a62b72735abd01beb1c0b67aea0ed075445f36d978b&smart=true&width=1200&height=900",
-   "date": "2027-01-01T01:12:00+00:00"
-  },
-  {
-   "title": "Horóscopo de hoy, viernes 01 de enero: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-hoy-viernes-01-enero-predicciones-salud-amor-dinero_0_WNmct6moTc.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/Fpk73rLHR_1200x630__1.jpg",
-   "date": "2027-01-01T01:05:14+00:00"
-  },
-  {
-   "title": "Año Nuevo, ¿amor nuevo? Siete propuestas para conocer gente cara a cara y salir de las apps de citas en 2027",
-   "link": "https://www.clarin.com/relaciones/ano-nuevo-amor-nuevo-propuestas-conocer-gente-cara-cara-salir-apps-citas-2027_0_wBNL8sLpDx.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2026/12/30/VeulkdMCB_1200x630__1.jpg",
-   "date": "2027-01-01T01:01:56+00:00"
-  },
-  {
-   "title": "Hoy se abre el portal 1/1: qué energía se activa y cómo aprovecharla el 1° de enero de 2027",
-   "link": "https://www.clarin.com/astrologia/hoy-abre-portal-11-energia-activa-aprovecharla-1-enero-2027_0_OcN4VB84zC.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/10/30/UFQp4hQ0n_1200x630__1.jpg",
-   "date": "2027-01-01T01:01:56+00:00"
-  },
-  {
-   "title": "Horóscopo Piscis de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_nYVlnb3rYy.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/CARw9hXRq_1200x630__1.jpg",
-   "date": "2027-01-01T01:00:07+00:00"
-  },
-  {
-   "title": "Horóscopo Capricornio de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_DcmQS3yR9U.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/oBXiT9egH_1200x630__1.jpg",
-   "date": "2027-01-01T01:00:06+00:00"
-  },
-  {
-   "title": "Horóscopo Acuario de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_S61pSEyWSw.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/3aUZrbf7g_1200x630__1.jpg",
-   "date": "2027-01-01T01:00:06+00:00"
-  },
-  {
-   "title": "Horóscopo Sagitario de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-sagitario-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_fEtJmwQdue.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/YS7h77-K__1200x630__1.jpg",
-   "date": "2027-01-01T01:00:05+00:00"
-  },
-  {
-   "title": "Horóscopo Escorpio de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-escorpio-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_r5C2iAcvtE.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/ue6e-5xau_1200x630__1.jpg",
-   "date": "2027-01-01T01:00:05+00:00"
-  },
-  {
-   "title": "Horóscopo Virgo de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
-   "link": "https://www.clarin.com/astrologia/horoscopo-virgo-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_SMZ18lQMpa.html",
-   "source": "Clarín",
-   "cat": "argentina",
-   "image": "https://www.clarin.com/img/2020/07/07/ff-2UbFdW_1200x630__1.jpg",
-   "date": "2027-01-01T01:00:04+00:00"
-  },
-  {
-   "title": "Daniel López Rosetti y una frase que toma relevancia a fines de diciembre: “La vida es la administración del saldo, lo que tenemos por delante”",
-   "link": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-y-una-frase-que-toma-relevancia-a-fines-de-diciembre-la-vida-es-la-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/ZWK2GHMSGBCJ5MHSFZSNHRGSZU.png?auth=f3f7ffe31c2122f63e28b8e1cff393e430ab9d75c267edeb94e9cc8187385475&smart=true&width=2000&height=1333",
-   "date": "2027-01-01T01:00:00+00:00"
-  },
-  {
-   "title": "Victor Wembanyama batió un récord de San Antonio Spurs: 19 partidos seguidos con 25 puntos o más",
-   "link": "https://www.lanacion.com.ar/deportes/basquetbol/victor-wembanyama-batio-un-record-de-san-antonio-spurs-19-partidos-seguidos-con-25-puntos-o-mas-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/K2OPOQZITJC35DL2IN6OXHVGXY.JPG?auth=777891e06d8e973e79fd97dcf8b7aebfd79f1668a8f52acdd8a4f91da9649558&smart=true&width=3964&height=2643",
-   "date": "2027-01-01T00:32:49+00:00"
-  },
-  {
-   "title": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
-   "link": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/IAS5LVPAINEAREW34UCQAINPH4.jpg?auth=6ef61532d2c3781227c5d101a0598257bab4804f1480a20aa8c65b0dfc4f9248&smart=true&width=965&height=643",
-   "date": "2027-01-01T00:31:35+00:00"
-  },
-  {
-   "title": "Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recuperación llegue de lleno a su casa”",
-   "link": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/X6ROOE2KCJGSTOKWHXHQ4VL2S4.JPG?auth=4489efe528252a23f0dd5fac8c8d2058bacf811a5dcef71192aa436681329e92&smart=true&width=2000&height=1333",
-   "date": "2027-01-01T00:24:22+00:00"
-  },
-  {
-   "title": "Confirmed by the State Department | Immigrants who have obtained U.S. citizenship can apply for their first passport online if they meet these requirements",
-   "link": "https://www.cronista.com/en/immigration/confirmed-by-the-state-department-immigrants-who-have-obtained-us-citizenship-can-apply-for-their-first-passport-online-if-they-meet-these-requirements/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/UZEOEDMIGZBXDKTMQ5UASZADW4.png?auth=fec86b3745bbd1d3b3f01f01c5fb887872c5b715b74c25a570932b514e152d4e&smart=true&width=1200&height=900",
-   "date": "2027-01-01T00:11:00+00:00"
-  },
-  {
-   "title": "El tierno posteo de Maxi López y Daniela Christiansson por el primer cumpleaños de su hijo Lando",
-   "link": "https://tn.com.ar/show/famosos/2026/12/31/el-tierno-posteo-de-maxi-lopez-y-daniela-christiansson-por-el-primer-cumpleanos-de-su-hijo-lando/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/MVCZUEOGRVDLFLV567BF3HJSNU.jpg?auth=4971b410a38a0f8d1eab98a0a1099a6f70db4e12ff6446aa6263375675b2155c",
-   "date": "2027-01-01T00:01:27+00:00"
-  },
-  {
-   "title": "Miguel Díaz-Canel llamó a un diálogo “respetuoso, serio y responsable” con Washington tras el bombardeo",
-   "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/4VMWLIL55FFWRPXIBTQTL7RDJA.jpg?auth=fce3b2907f50d464dfb5a2b5da11b226f99285766f665293af8b30f87de72542&smart=true&width=2048&height=1363",
-   "date": "2027-01-01T00:00:00+00:00"
-  },
-  {
-   "title": "El presidente Javier Milei permanecerá en funciones todo el verano y no se tomará vacaciones",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/T2ISQD5XL5FC5LAYET5YM7OLUI.JPG?auth=311a62e096618e3dc8ba28cd07c2780e985ea31951d7bf0dac93093c75b0c637&smart=true&width=2000&height=1333",
-   "date": "2027-01-01T00:00:00+00:00"
-  },
-  {
-   "title": "Gabriel Rolón y su particular concepto de la felicidad: “Podemos alcanzar la faltacidad, la mezcla de falta y felicidad, que es una felicidad en falta”",
-   "link": "https://www.lanacion.com.ar/lnmas/gabriel-rolon-y-su-particular-concepto-de-la-felicidad-podemos-alcanzar-la-faltacidad-la-mezcla-de-nid31122026/",
-   "source": "La Nación",
-   "cat": "argentina",
-   "image": "https://resizer.glanacion.com/resizer/v2/RWSKZQGI3VHWZH5ZJWI3XP4ZD4.jpg?auth=1171a73c101f7d38fd73e43f9428b2b6c7e949f84a862dddbbcd931d73661407&smart=true&width=2000&height=1333",
-   "date": "2027-01-01T00:00:00+00:00"
-  },
-  {
-   "title": "Matías Palleiro publicó un tierno video de su hijo Arturo tras el trasplante de Jimena Barón: “Hermosa mañana”",
-   "link": "https://tn.com.ar/show/famosos/2026/12/31/matias-palleiro-publico-un-tierno-video-de-su-hijo-arturo-tras-el-trasplante-de-jimena-baron-hermosa-manana/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/WW2FQG3VCZCWJO77SNFI7N4PKA.png?auth=a2593d35e31a64f39a36f852cedae3eb6cad62c97d794d3744dfcf47541e7e92",
-   "date": "2026-12-31T23:58:45+00:00"
-  },
-  {
-   "title": "Javier Milei saludó a los argentinos por fin de año y prometió: “El 2027 va a ser mejor que el 2026”",
-   "link": "https://tn.com.ar/politica/2026/12/31/milei-dialogo-con-el-nuevo-primer-ministro-de-israel-confirmo-la-alianza-estrategica-y-el-compromiso-contra-el-terrorismo/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/MTTBRJLNKZDCXHTIQUBNGAM2AU.JPG?auth=d552f410a084d8c4e5aa4bad1ca81a1236c0481a92028e9f3e4139aedaea4146",
-   "date": "2026-12-31T23:58:01+00:00"
-  },
-  {
-   "title": "Confirmed | Mothers can seek child support during pregnancy and claim medical expenses from conception in Kansas",
-   "link": "https://www.cronista.com/en/finance/confirmed-mothers-can-seek-child-support-during-pregnancy-and-claim-medical-expenses-from-conception-in-kansas/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/EIKJHKHKNNBPTJCB67U74BORZI.png?auth=240152b1c8ebaff6a01206bccb1bae4d950cf6cbfac2168ebcef01cb2f4d8dab&smart=true&width=1200&height=900",
-   "date": "2026-12-31T23:54:00+00:00"
   },
   {
    "title": "Uno por uno, todos los aumentos que llegan en enero de 2027",
@@ -248,78 +416,6 @@
    "cat": "mundo",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ca0/live/362dab80-0572-11f2-b462-6bbda1ac84cb.jpg",
    "date": "2026-12-31T23:32:27+00:00"
-  },
-  {
-   "title": "Postales familiares, una reflexión sobre la paternidad y optimismo para 2027: Julián Álvarez despidió el año con un sentido posteo",
-   "link": "https://tn.com.ar/deportes/futbol/2026/12/31/cambio-nuestra-forma-de-entender-la-vida-el-posteo-de-julian-alvarez-para-despedir-su-primer-ano-como-papa/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/VUXDLXZRLVGTJPIX6E5KFQUV4U.jpg?auth=2bf05cc3736b188e31b4312e433805e20e337b11faa11a1618e1721ffcd60c64",
-   "date": "2026-12-31T23:31:50+00:00"
-  },
-  {
-   "title": "Confirmado | Estados Unidos no pide visa americana de turismo o negocios para ingresar al país a quienes puedan cumplir con este requisito de nacionalidad",
-   "link": "https://www.cronista.com/usa/trending/confirmado-estados-unidos-no-pide-visa-americana-de-turismo-o-negocios-para-ingresar-al-pais-a-quienes-puedan-cumplir-con-este-requisito-de-nacionalidad/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/HA74JFXLDFES7BWU5TOPPEPNMY.png?auth=2031aebe347f489127bd7bacf2fd7a71576effc32b672c196843fab4e7e34e36&smart=true&width=1200&height=900",
-   "date": "2026-12-31T23:30:00+00:00"
-  },
-  {
-   "title": "Video: una mujer fue acusada de golpear a su perro con un palo en Salta y rescataron a tres animales",
-   "link": "https://tn.com.ar/policiales/2026/12/31/video-una-mujer-fue-acusada-de-golpear-a-su-perro-con-un-palo-en-salta-y-rescataron-a-tres-animales/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F1-398-9d73874c0eeb1798754139163-1798756812.jpg?auth=f4a8d60646b97dadb7299b7bc0d35757534ebbb410914ddb52ff79ff409e3ff9&width=1023",
-   "date": "2026-12-31T23:18:21+00:00"
-  },
-  {
-   "title": "IRS confirms tax break: Car buyers must include this code on their tax return to claim an annual deduction of up to $10,000",
-   "link": "https://www.cronista.com/en/finance/irs-confirms-tax-break-car-buyers-must-include-this-code-on-their-tax-return-to-claim-an-annual-deduction-of-up-to-10000/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/IJRU3I6FNVB6XL5JXMAKFKHKRM.png?auth=c76031fc54bdcb4c3db23213474d9c4f1a3cbf3d3f4919c94a3388a30e906c03&smart=true&width=1200&height=900",
-   "date": "2026-12-31T23:05:00+00:00"
-  },
-  {
-   "title": "¿Mesa adentro o afuera? El pronóstico del tiempo en el AMBA para despedir el 2026 y recibir el Año Nuevo",
-   "link": "https://tn.com.ar/sociedad/2026/12/31/mesa-adentro-o-afuera-el-pronostico-del-tiempo-en-el-amba-para-despedir-el-2026-y-recibir-el-ano-nuevo/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/PQSQHBQB6JAVRNCXEQ2C5JMASA.png?auth=6e44424ab3fefd04025b2ae83cbe392e3634125cda98f76627541ecad97baef6",
-   "date": "2026-12-31T23:00:58+00:00"
-  },
-  {
-   "title": "Emma Grigg, especialista en comportamiento animal: “Los gatos también ronronean cuando están heridos o necesitan ayuda”",
-   "link": "https://tn.com.ar/sociedad/2026/12/31/emma-grigg-especialista-en-comportamiento-animal-los-gatos-tambien-ronronean-cuando-estan-heridos-o-necesitan-ayuda/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/PL74ADHQSRGZNINVTYHYZXYWLU.jpg?auth=8ba605713e7b14195160894ccd606be69de5c964d3fc6abfc0db4b90de359201",
-   "date": "2026-12-31T22:54:38+00:00"
-  },
-  {
-   "title": "Así será la tecnología en 2027: cinco novedades que cambiarán nuestra vida cotidiana",
-   "link": "https://tn.com.ar/tecno/novedades/2026/12/31/asi-sera-la-tecnologia-en-2027-cinco-novedades-que-cambiaran-nuestra-vida-cotidiana/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/G4SJNBVOHFDKHFCST76L2C5GFI.png?auth=9e46a5b1fc0ebe5c622eedbafff0687547b5df0e561031b451c184d25491e683",
-   "date": "2026-12-31T22:53:55+00:00"
-  },
-  {
-   "title": "Under Canada Pension Plan rules, retirees under 70 who keep working can still contribute to increase their pension",
-   "link": "https://www.cronista.com/en/canada/under-canada-pension-plan-rules-retirees-under-70-who-keep-working-can-still-contribute-to-increase-their-pension/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/WKLTRR646ZHF7FHCX5ZOB76QUA.jpg?auth=9cf9157240c9a3bcf9b504582bbc665d828c7b3f98089250ce73f4e741d12923&smart=true&width=1200&height=900",
-   "date": "2026-12-31T22:52:00+00:00"
-  },
-  {
-   "title": "Under U.S. immigration law, foreigners who falsely claim to be U.S. citizens can have their visas revoked and face a lifetime ban",
-   "link": "https://www.cronista.com/en/today/under-us-immigration-law-foreigners-who-falsely-claim-to-be-us-citizens-can-have-their-visas-revoked-and-face-a-lifetime-ban/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/OI76JRNRWNAR7IEDP2OSTKECIA.png?auth=a4223398c3d8bfa70f1226ce500673342d6630cbe589b1fcf4f8854969a5d81d&smart=true&width=1200&height=900",
-   "date": "2026-12-31T22:45:00+00:00"
   },
   {
    "title": "Miles de familias comienzan 2027 con tarjetas bloqueadas por el hackeo a Prisma",
@@ -378,14 +474,6 @@
    "date": "2026-12-31T21:55:00+00:00"
   },
   {
-   "title": "Por qué Warsh acierta en la Fed: su receta para navegar las tormentas que rodean a EE. UU.",
-   "link": "https://www.cronista.com/columnistas/por-que-warsh-acierta-en-la-fed-su-receta-para-navegar-las-tormentas-que-rodean-a-ee-uu/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/OSSYXPCPVNF2NHHR7Z4AZDP6AA.JPG?auth=ed0cd5180b37ed99ff29362b870840fe8034fc6dd96d9aca348c1224b49153e3&smart=true&width=1200&height=900",
-   "date": "2026-12-31T21:52:11+00:00"
-  },
-  {
    "title": "Tiziano Gravier habló del fuerte accidente que sufrió en la nieve: \"Fue un susto\"",
    "link": "https://www.perfil.com/entretenimiento/tiziano-gravier-hablo-del-fuerte-accidente-que-sufrio-en-la-nieve-fue-un-susto-ahqfw8l2Z6Sh",
    "source": "Perfil",
@@ -400,14 +488,6 @@
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2026/12/20/cOcQ5_voS_1200x630__1.jpg",
    "date": "2026-12-31T21:47:25+00:00"
-  },
-  {
-   "title": "Balance literario 2026: el ranking de los libros más vendidos en Argentina a lo largo del año",
-   "link": "https://www.perfil.com/arte-cultura/ranking-2026-los-libros-mas-vendidos-en-argentina-durante-el-ano-a50-jsm-aetiv1q638rI",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/1ecdcf58e133-proyecto-nuevo-2026-12-10t162132293.webp",
-   "date": "2026-12-31T21:43:21+00:00"
   },
   {
    "title": "El cierre de 2026 a puro golazo: las joyas que despidieron el año en el fútbol mundial",
@@ -426,14 +506,6 @@
    "date": "2026-12-31T21:39:00+00:00"
   },
   {
-   "title": "Fuegos artificiales y música por la llegada del 2027: los mejores videos de los festejos de Año Nuevo en el mundo",
-   "link": "https://tn.com.ar/internacional/2026/12/31/fuegos-artificiales-y-musica-asi-fueron-los-primeros-festejos-de-ano-nuevo-en-el-mundo/",
-   "source": "TN",
-   "cat": "argentina",
-   "image": "https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F1-419-9b91d183ecd61798739051972-1798752736.jpg?auth=1f99db79e0fcc0b6e829cef6f651049a94af63573a8c2133518bc467dbf151a2&width=1023",
-   "date": "2026-12-31T21:33:19+00:00"
-  },
-  {
    "title": "Otro adiós: Marchesin se despidió de Boca con un emotivo posteo",
    "link": "https://www.ole.com.ar/boca-juniors/agustinmarchesin-boca-labombonera-leandroparedes-leandrobrey-alianzalima-francomastantuono-sergioromero-copalibertadores_0_rahXGg7FsB.html",
    "source": "Olé",
@@ -448,22 +520,6 @@
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2026/12/31/oSq-eILfH_1200x630__1.jpg",
    "date": "2026-12-31T21:28:12+00:00"
-  },
-  {
-   "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
-   "link": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-   "date": "2026-12-31T21:27:31+00:00"
-  },
-  {
-   "title": "Fin de año en la Ciudad de Buenos Aires: los festejos, los servicios afectados y cómo funcionará la Capital durante la llegada de 2027",
-   "link": "https://www.perfil.com/sociedad/fin-de-ano-en-la-ciudad-de-buenos-aires-los-festejos-los-servicios-afectados-y-como-funcionara-la-capital-durante-la-llegada-de-2027-aGP596i0lcUP",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/66eb800fa8f1-cp0045-cedoc-2.webp",
-   "date": "2026-12-31T21:26:53+00:00"
   },
   {
    "title": "Hackearon la empresa que procesa pagos de Visa, Mastercard y American Express, y miles de clientes no pueden usar sus tarjetas de crédito",
@@ -498,14 +554,6 @@
    "date": "2026-12-31T21:05:35+00:00"
   },
   {
-   "title": "El 2027 de la Selección Argentina: Scaloni afronta un desafío inédito sin Messi",
-   "link": "https://www.perfil.com/deportes/el-2027-de-la-seleccion-argentina-scaloni-afronta-un-desafio-inedito-sin-messi-aGgpS0M3sLqQ",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/af290ca1f885-mixcollage-12-nov-2026-06-27-pm-2679.webp",
-   "date": "2026-12-31T21:00:35+00:00"
-  },
-  {
    "title": "Ciberataque en el sistema financiero: bloquean miles de tarjetas de crédito de distintos bancos tras hackeo",
    "link": "https://www.ambito.com/finanzas/ciberataque-el-sistema-financiero-bloquean-miles-tarjetas-credito-distintos-bancos-hackeo-n6361580",
    "source": "Ámbito",
@@ -520,14 +568,6 @@
    "cat": "deportes",
    "image": "https://www.ole.com.ar/images/2026/12/31/nP9AcIUMz_1200x630__1.jpg",
    "date": "2026-12-31T20:49:23+00:00"
-  },
-  {
-   "title": "Trump evalúa volver a atacar Irán y Teherán advierte que está “cargado y listo”",
-   "link": "https://www.perfil.com/internacional/trump-evalua-volver-a-atacar-iran-y-teheran-advierte-que-esta-cargado-y-listo-aoIQj1l9KjPj",
-   "source": "Perfil",
-   "cat": "argentina",
-   "image": "https://media.perfil.com/prod/images/gm_preview/cf7647e0c5d7-collage-trump-iran.webp",
-   "date": "2026-12-31T20:48:30+00:00"
   },
   {
    "title": "El día que Ponzio tuvo que marcar a Gallardo y sufrió una de sus mañas",
@@ -624,14 +664,6 @@
    "cat": "economia",
    "image": "https://www.clarin.com/img/2017/08/18/HkxNxCEd-_1200x630.jpg",
    "date": "2026-12-31T16:20:09+00:00"
-  },
-  {
-   "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-   "link": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0451/live/ce7efdc0-f7e0-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-31T16:18:13+00:00"
   },
   {
    "title": "Estados Unidos pone aranceles al cobre en un mercado dominado por China: qué cambia para la Argentina",
@@ -778,14 +810,6 @@
    "date": "2026-12-31T12:09:14+00:00"
   },
   {
-   "title": "¿Por qué bebemos más alcohol en Nochevieja, incluso cuando nos hemos propuesto beber menos?",
-   "link": "https://muyinteresante.okdiario.com/ciencia/por-que-bebemos-mas-alcohol-nochevieja.html",
-   "source": "Muy Interesante",
-   "cat": "ciencia",
-   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/por-que-bebemos-mas-alcohol-nochevieja-og.jpg",
-   "date": "2026-12-31T11:35:40+00:00"
-  },
-  {
    "title": "Cómo funciona la química que da color a los fuegos artificiales",
    "link": "https://www.bbc.com/mundo/articles/c6gmm8ve32r8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -802,20 +826,20 @@
    "date": "2026-12-31T11:24:54+00:00"
   },
   {
+   "title": "Por qué irse de vacaciones puede alterar el funcionamiento del intestino y cómo prevenir el estreñimiento",
+   "link": "https://tn.com.ar/salud/bienestar/2026/12/31/por-que-irse-de-vacaciones-puede-alterar-el-funcionamiento-del-intestino-y-como-prevenir-el-estrenimiento/",
+   "source": "TN",
+   "cat": "argentina",
+   "image": "https://tn.com.ar/resizer/v2/NNLGJLOULJFTZINXTGQQSVMKZ4.png?auth=d83d1b592fcacbbc70ff71c4069500cabff0e619df1a71c53bb04fcf06d3c8a2",
+   "date": "2026-12-31T11:02:22+00:00"
+  },
+  {
    "title": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
    "link": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "cat": "mundo",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60ac/live/8df15bf0-fa32-11f1-b7e9-fba478f7680d.jpg",
    "date": "2026-12-31T10:26:28+00:00"
-  },
-  {
-   "title": "Cinco libros de neurociencia para regalar en Reyes y descubrir los secretos de nuestra propia mente",
-   "link": "https://muyinteresante.okdiario.com/ciencia/cinco-libros-neurociencia-cerebro-memoria-regalar-reyes.html",
-   "source": "Muy Interesante",
-   "cat": "ciencia",
-   "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/libros-mente-navidad-og.jpg",
-   "date": "2026-12-31T10:04:18+00:00"
   },
   {
    "title": "Plazo fijo en pesos: cuánto invertir antes de fin de año para ganar $100.000 en enero de 2027",
@@ -872,14 +896,6 @@
    "cat": "espectaculos",
    "image": "https://www.clarin.com/img/2026/06/05/SMYcvyGwD_1200x630__1.jpg",
    "date": "2026-12-31T09:01:49+00:00"
-  },
-  {
-   "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-   "link": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3e1/live/c7873d80-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "date": "2026-12-31T04:58:00+00:00"
   },
   {
    "title": "El nuevo mapa empresario argentino: quiénes salieron de compras, quiénes quedaron en el camino y qué viene en 2027",
@@ -944,22 +960,6 @@
    "cat": "espectaculos",
    "image": "https://www.clarin.com/img/2026/12/30/NWknpFjpN_1200x630__1.jpg",
    "date": "2026-12-30T15:24:49+00:00"
-  },
-  {
-   "title": "La baja de la inflación cambia el mapa de las inversiones en pesos: qué pasará con el plazo fijo y los bonos CER",
-   "link": "https://www.cronista.com/finanzas-mercados/como-le-ira-al-plazo-fijo-tradicional-contra-el-uva-y-los-bonos-cer-la-inversion-ganadora-de-diciembre/",
-   "source": "El Cronista",
-   "cat": "economia",
-   "image": "https://www.cronista.com/resizer/v2/W7FPIS4YE5HZ5E7Y32Y2TK34OU.jpg?auth=5557995df2536183181c01e9b78dff3ee80d0e5779b0756dd74f1291fedcebdc&smart=true&width=1200&height=900",
-   "date": "2026-12-30T15:20:43+00:00"
-  },
-  {
-   "title": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
-   "link": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "cat": "mundo",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a2/live/e06c2d60-03b0-11f2-83aa-1be806eb3ef7.png",
-   "date": "2026-12-30T04:58:22+00:00"
   }
  ]
 }
